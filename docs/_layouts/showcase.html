@@ -1,7 +1,9 @@
 {%- assign language = page.language -%}
 {%- assign copy = site.data.showcase[language] -%}
 {%- assign brand = copy.brand | default: 'Tuck' -%}
-{%- assign privacy_url = '/privacy/' | relative_url -%}
+{%- assign privacy_anchor = copy.privacy_anchor | default: '#english' -%}
+{%- assign privacy_url = '/privacy/' | relative_url | append: privacy_anchor -%}
+{%- assign download_url = 'https://github.com/Ruaridh1014/tuck/releases/download/v1.0.0/tuck-v1.0.0.crx' -%}
 {%- assign icon_url = '/assets/tuck.png' | relative_url -%}
 {%- assign sidebar_image = '/screenshots/01-sidebar-cascade.png' | relative_url -%}
 {%- assign settings_image = '/screenshots/04-options-live-preview.png' | relative_url -%}
@@ -11,7 +13,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ copy.lead | escape }}">
+  <meta name="description" content="{{ copy.privacy_promise | escape }} {{ copy.lead | escape }}">
   <meta name="theme-color" content="#f4f5f7">
   <title>{{ brand | escape }} — {{ copy.product | escape }}</title>
   <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -30,9 +32,9 @@
   <header class="masthead wrap">
     <a class="brand" href="{{ page.url | relative_url }}"><img src="{{ icon_url }}" alt="" width="32" height="32"><bdi>{{ brand | escape }}</bdi></a>
     <nav aria-label="{{ copy.main_nav | escape }}">
+      <a href="#privacy">{{ copy.privacy_nav | escape }}</a>
       <a href="#features">{{ copy.features | escape }}</a>
       <a href="#install">{{ copy.install | escape }}</a>
-      <a href="https://github.com/Ruaridh1014/tuck">GitHub</a>
       <details class="language-picker">
         <summary><span class="visually-hidden">{{ copy.language | escape }} </span><bdi>{{ copy.label | escape }}</bdi></summary>
         <ul aria-label="{{ copy.language | escape }}">
@@ -52,9 +54,10 @@
       <div class="hero-copy">
         <p class="product-type">{{ copy.product | escape }}</p>
         <h1 id="hero-title">{{ copy.headline | escape }}</h1>
+        <a class="hero-privacy" href="#privacy">{{ copy.privacy_promise | escape }}</a>
         <p class="lead">{{ copy.lead | escape }}</p>
         <div class="actions">
-          <a class="button" href="https://github.com/Ruaridh1014/tuck/releases/download/v1.0.0/tuck-v1.0.0.crx">{{ copy.download | escape }} <span aria-hidden="true">↓</span></a>
+          <a class="button" href="{{ download_url }}">{{ copy.download | escape }} <span aria-hidden="true">↓</span></a>
           <a class="quiet-link" href="#install">{{ copy.instructions | escape }} <span class="external-mark" aria-hidden="true">↗</span></a>
         </div>
         <p class="compatibility">{{ copy.crx | escape }} · <bdi>Chrome, Brave, Edge</bdi></p>
@@ -66,6 +69,31 @@
         </a>
         <figcaption>{{ copy.sidebar_caption | escape }}</figcaption>
       </figure>
+    </section>
+
+    <section id="privacy" class="privacy-panel wrap" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">{{ copy.privacy_heading | escape }}</h2>
+      <div class="privacy-grid">
+        <div>
+          <h3>{{ copy.privacy_device_heading | escape }}</h3>
+          <p>{{ copy.privacy_device_body | escape }}</p>
+        </div>
+        <div>
+          <h3>{{ copy.privacy_network_heading | escape }}</h3>
+          <p>{{ copy.privacy_network_body | escape }}</p>
+        </div>
+        <div>
+          <h3>{{ copy.privacy_isolation_heading | escape }}</h3>
+          <p>{{ copy.privacy_isolation_body | escape }}</p>
+        </div>
+      </div>
+      <div class="privacy-footer">
+        <p>{{ copy.privacy_search | escape }}</p>
+        <div class="privacy-links">
+          <a href="{{ privacy_url }}">{{ copy.privacy | escape }}</a>
+          <a href="https://github.com/Ruaridh1014/tuck">{{ copy.source | escape }}</a>
+        </div>
+      </div>
     </section>
 
     <section id="features" class="features wrap" aria-labelledby="features-title">
@@ -93,8 +121,7 @@
     <section id="install" class="install wrap" aria-labelledby="install-title">
       <div>
         <h2 id="install-title">{{ copy.get_heading | escape }}</h2>
-        <p>{{ copy.local | escape }}</p>
-        <a class="quiet-link" href="{{ privacy_url }}{{ copy.privacy_anchor | default: '#english' }}">{{ copy.privacy | escape }} <span class="external-mark" aria-hidden="true">↗</span></a>
+        <a class="button" href="{{ download_url }}">{{ copy.download | escape }} <span aria-hidden="true">↓</span></a>
       </div>
       <div class="install-card">
         <h3>{{ copy.install_heading | escape }}</h3>
@@ -108,7 +135,7 @@
   <footer class="footer wrap">
     <a class="brand" href="{{ page.url | relative_url }}"><img src="{{ icon_url }}" alt="" width="24" height="24"><bdi>{{ brand | escape }}</bdi></a>
     <nav aria-label="{{ copy.project_nav | escape }}">
-      <a href="{{ privacy_url }}{{ copy.privacy_anchor | default: '#english' }}">{{ copy.privacy | escape }}</a>
+      <a href="{{ privacy_url }}">{{ copy.privacy | escape }}</a>
       <a href="https://github.com/Ruaridh1014/tuck/issues">{{ copy.support | escape }}</a>
       <a href="https://github.com/Ruaridh1014/tuck">{{ copy.source | escape }}</a>
     </nav>

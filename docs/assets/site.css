@@ -169,6 +169,12 @@ h1 {
 [dir="rtl"] .external-mark { display: inline-block; transform: scaleX(-1); }
 
 .lead { max-inline-size: 39ch; font-size: clamp(1.05rem, 1.65vw, 1.25rem); }
+.hero-privacy {
+  display: inline-block;
+  margin-block-end: 10px;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  font-weight: 650;
+}
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; margin-block-start: 28px; }
 .button {
   display: inline-flex;
@@ -200,9 +206,39 @@ h1 {
 .browser-frame img { inline-size: 100%; border-radius: 6px; }
 figcaption { margin-block-start: 14px; color: var(--subtle); font-size: .88rem; }
 
-.features { border-block-start: 1px solid var(--line); padding-block: clamp(36px, 5.5vw, 72px); }
 h2 { font-size: clamp(2rem, 4vw, 3.15rem); line-height: 1.12; letter-spacing: -.035em; }
 h3 { font-size: 1.3rem; letter-spacing: -.028em; line-height: 1.25; }
+.privacy-panel {
+  padding: clamp(22px, 4vw, 54px);
+  border-radius: 14px;
+  color: var(--white);
+  background: var(--ink);
+}
+.privacy-panel p { color: #d0daeb; }
+.privacy-panel a { color: #d6e8ff; }
+.privacy-panel :focus-visible { outline-color: #b2d4ff; }
+.privacy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 42px);
+  margin-block: clamp(22px, 3vw, 38px);
+}
+.privacy-grid h3 { margin-block-end: 8px; }
+.privacy-grid > div { overflow-wrap: anywhere; }
+.privacy-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px 28px;
+  justify-content: space-between;
+  padding-block-start: 18px;
+  border-block-start: 1px solid #53627b;
+  font-size: .93rem;
+}
+.privacy-footer p { max-inline-size: 68ch; }
+.privacy-links { display: flex; flex-wrap: wrap; gap: 8px 22px; font-weight: 600; }
+
+.features { padding-block: clamp(42px, 6vw, 84px); }
 .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); margin-block-start: 22px; }
 .screenshot { border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
 .feature h3 { margin-block: 18px 6px; }
@@ -216,7 +252,8 @@ h3 { font-size: 1.3rem; letter-spacing: -.028em; line-height: 1.25; }
   border-block-start: 1px solid var(--line);
 }
 
-.install h2 + p, .install-card h3 + p { margin-block-start: 12px; }
+.install h2 + .button { margin-block-start: 18px; }
+.install-card h3 + p { margin-block-start: 12px; }
 .install p { margin-block-end: 12px; max-inline-size: 62ch; }
 .install-card { padding: clamp(18px, 3vw, 32px); border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
 .footer { border-block-start: 1px solid var(--line); }
@@ -240,6 +277,10 @@ h3 { font-size: 1.3rem; letter-spacing: -.028em; line-height: 1.25; }
   .hero, .install { grid-template-columns: 1fr; }
   .hero { gap: 26px; }
   .hero-copy { padding-block-end: 0; }
+}
+
+@media (max-width: 680px) {
+  .privacy-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 540px) {
