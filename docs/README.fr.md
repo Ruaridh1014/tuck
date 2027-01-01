@@ -28,6 +28,16 @@
 
 ---
 
+## Captures d’écran
+
+Les captures présentent l’interface en anglais.
+
+| Barre latérale de favoris | Nouvel onglet |
+| --- | --- |
+| <a href="screenshots/01-sidebar-cascade.png"><img src="screenshots/01-sidebar-cascade.png" width="400" alt="Barre latérale en anglais avec menus de favoris en cascade"></a> | <a href="screenshots/02-newtab-home.png"><img src="screenshots/02-newtab-home.png" width="400" alt="Nouvel onglet en anglais avec raccourcis, horloge et date"></a> |
+| **Personnalisation de l’accueil** | **Aperçu en direct dans les réglages** |
+| <a href="screenshots/03-newtab-customize.png"><img src="screenshots/03-newtab-customize.png" width="400" alt="Panneau de personnalisation de l’accueil en anglais"></a> | <a href="screenshots/04-options-live-preview.png"><img src="screenshots/04-options-live-preview.png" width="400" alt="Page de réglages en anglais avec aperçu interactif de la barre latérale"></a> |
+
 ## Fonctionnalités principales
 
 - **Partout dans le navigateur** : sur les sites web via Shadow DOM fermé et `iframe` isolé (`use_dynamic_url: true`) ; nouvel onglet minimaliste hors ligne façon Chrome (recherche via `chrome.search.query`, raccourcis, fonds locaux dans `IndexedDB`, horloge et date unifiées, interrupteur pour restaurer la page par défaut) ; sur les pages restreintes, cliquez sur l'icône ou appuyez sur **`Alt + Shift + B`** pour ouvrir le `sidePanel` natif.
@@ -42,9 +52,9 @@
 
 ## Installation (Mode développeur)
 
-1. `git clone https://github.com/Ruaridh1014/tuck.git`
+1. Téléchargez et décompressez le ZIP de l’extension depuis la [dernière version sur GitHub](https://github.com/Ruaridh1014/tuck/releases/latest) ou exécutez `git clone https://github.com/Ruaridh1014/tuck.git`.
 2. Ouvrez `chrome://extensions` (ou `brave://extensions`) et activez le **Mode développeur**.
-3. Cliquez sur **Charger l'extension non empaquetée** et sélectionnez le dossier `tuck`.
+3. Cliquez sur **Charger l'extension non empaquetée** et sélectionnez le dossier contenant `manifest.json`.
 4. *(Optionnel)* Appuyez sur **`Cmd + Shift + B`** (`Ctrl + Shift + B` sous Windows/Linux) pour masquer la barre supérieure du navigateur.
 
 ## Empaquetage

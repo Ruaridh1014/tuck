@@ -28,6 +28,16 @@
 
 ---
 
+## 스크린샷
+
+스크린샷은 영어 인터페이스를 보여 줍니다.
+
+| 사이드 북마크 바 | 새 탭 |
+| --- | --- |
+| <a href="screenshots/01-sidebar-cascade.png"><img src="screenshots/01-sidebar-cascade.png" width="400" alt="영어 사이드바와 계단식 북마크 폴더 메뉴"></a> | <a href="screenshots/02-newtab-home.png"><img src="screenshots/02-newtab-home.png" width="400" alt="바로가기, 시계, 날짜를 표시하는 영어 새 탭"></a> |
+| **홈 맞춤설정** | **설정 실시간 미리보기** |
+| <a href="screenshots/03-newtab-customize.png"><img src="screenshots/03-newtab-customize.png" width="400" alt="영어 홈 맞춤설정 패널"></a> | <a href="screenshots/04-options-live-preview.png"><img src="screenshots/04-options-live-preview.png" width="400" alt="사이드바를 직접 조작할 수 있는 영어 설정 페이지"></a> |
+
 ## 주요 기능
 
 - **모든 화면 지원**: 일반 웹페이지에서는 닫힌 Shadow DOM 가장자리 트리거와 격리 확장 `iframe`(`use_dynamic_url: true`)으로 작동합니다. 새 탭은 Chrome 스타일의 미니멀 오프라인 홈(`chrome.search.query` 기본 검색엔진, 자주 방문한 사이트/내 바로가기, 로컬 `IndexedDB` 배경화면, 통합 시계·날짜, 기본 새 탭 복구 스위치)을 제공합니다. 제한된 페이지에서는 툴바 아이콘 또는 **`Alt + Shift + B`** 로 기본 `sidePanel` 을 엽니다.
@@ -42,9 +52,9 @@
 
 ## 설치 방법 (개발자 모드)
 
-1. `git clone https://github.com/Ruaridh1014/tuck.git`
+1. [GitHub 최신 릴리스](https://github.com/Ruaridh1014/tuck/releases/latest)에서 확장 프로그램 ZIP을 다운로드해 압축을 풀거나 `git clone https://github.com/Ruaridh1014/tuck.git`을 실행합니다.
 2. `chrome://extensions` (또는 `brave://extensions`) 에서 **개발자 모드** 활성화.
-3. **압축해제된 확장 프로그램을 로드합니다** 클릭 후 `tuck` 폴더 선택.
+3. **압축해제된 확장 프로그램을 로드합니다** 클릭 후 `manifest.json`이 있는 폴더 선택.
 4. *(선택)* **`Cmd + Shift + B`** (Windows/Linux: `Ctrl + Shift + B`) 로 상단 기본 북마크 바를 숨길 수 있습니다.
 
 ## 패키징

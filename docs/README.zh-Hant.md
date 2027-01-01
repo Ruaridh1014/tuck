@@ -28,6 +28,16 @@
 
 ---
 
+## 介面截圖
+
+截圖使用英文介面。
+
+| 側邊書籤列 | 新分頁 |
+| --- | --- |
+| <a href="screenshots/01-sidebar-cascade.png"><img src="screenshots/01-sidebar-cascade.png" width="400" alt="英文側邊書籤列及多層資料夾選單"></a> | <a href="screenshots/02-newtab-home.png"><img src="screenshots/02-newtab-home.png" width="400" alt="顯示捷徑、時鐘與日期的英文新分頁"></a> |
+| **自訂首頁** | **設定頁即時預覽** |
+| <a href="screenshots/03-newtab-customize.png"><img src="screenshots/03-newtab-customize.png" width="400" alt="英文自訂首頁側邊面板"></a> | <a href="screenshots/04-options-live-preview.png"><img src="screenshots/04-options-live-preview.png" width="400" alt="含互動式側邊預覽的英文設定頁"></a> |
+
 ## 核心特色
 
 - **全場景覆蓋**：一般網頁採用關閉式 Shadow DOM 邊緣熱區 + 隔離擴充功能 `iframe`（`use_dynamic_url: true`）；新分頁提供 Chrome 同款極簡離線首頁（支援 `chrome.search.query`、常用網站 / 自訂捷徑拖曳與復原、本機 `IndexedDB` 桌布、統一時鐘與日期、可隨時切換回原生首頁）；受限系統頁可點工具列圖示或按 **`Alt + Shift + B`** 開啟原生 `sidePanel`。
@@ -42,9 +52,9 @@
 
 ## 本機安裝
 
-1. `git clone https://github.com/Ruaridh1014/tuck.git`
+1. 從 [GitHub 最新發行版](https://github.com/Ruaridh1014/tuck/releases/latest) 下載並解壓縮擴充功能 ZIP，或執行 `git clone https://github.com/Ruaridh1014/tuck.git`。
 2. 開啟 `chrome://extensions`（或 `brave://extensions` / `edge://extensions`）。
-3. 啟用右上角 **開發者模式**，點擊 **載入未封裝項目** 並選擇 `tuck` 資料夾。
+3. 啟用右上角 **開發者模式**，點擊 **載入未封裝項目** 並選擇 包含 `manifest.json` 的資料夾。
 4. *（選用）* 按 **`Cmd + Shift + B`**（Windows/Linux 為 `Ctrl + Shift + B`）隱藏瀏覽器頂部書籤列。
 
 ## 打包

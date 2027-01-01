@@ -28,6 +28,16 @@
 
 ---
 
+## スクリーンショット
+
+スクリーンショットは英語表示です。
+
+| サイドブックマークバー | 新しいタブ |
+| --- | --- |
+| <a href="screenshots/01-sidebar-cascade.png"><img src="screenshots/01-sidebar-cascade.png" width="400" alt="英語表示のサイドバーと階層型ブックマークメニュー"></a> | <a href="screenshots/02-newtab-home.png"><img src="screenshots/02-newtab-home.png" width="400" alt="ショートカットと時計、日付がある英語表示の新しいタブ"></a> |
+| **ホームのカスタマイズ** | **設定のリアルタイムプレビュー** |
+| <a href="screenshots/03-newtab-customize.png"><img src="screenshots/03-newtab-customize.png" width="400" alt="英語表示のホームカスタマイズパネル"></a> | <a href="screenshots/04-options-live-preview.png"><img src="screenshots/04-options-live-preview.png" width="400" alt="操作できるサイドバーのプレビュー付き英語設定画面"></a> |
+
 ## 主な機能
 
 - **全画面対応**：通常のウェブページは閉じた Shadow DOM のエッジトリガー＋隔離拡張 `iframe`（`use_dynamic_url: true`）で動作。新しいタブは Chrome 風のミニマルなオフラインホーム（`chrome.search.query` 既定検索、よく使うサイト / カスタムショートカット、ローカル `IndexedDB` 壁紙、統合時計＆日付、標準タブへ戻せるスイッチ付き）。設定画面などの制限ページではツールバーアイコンまたは **`Alt + Shift + B`** で標準 `sidePanel` を表示します。
@@ -42,9 +52,9 @@
 
 ## インストール（開発者モード）
 
-1. `git clone https://github.com/Ruaridh1014/tuck.git`
+1. [GitHub の最新リリース](https://github.com/Ruaridh1014/tuck/releases/latest)から拡張機能の ZIP をダウンロードして展開するか、`git clone https://github.com/Ruaridh1014/tuck.git` を実行します。
 2. `chrome://extensions`（または `brave://extensions`）を開き、**デベロッパーモード** を有効化。
-3. **パッケージ化されていない拡張機能を読み込む** から `tuck` フォルダを選択。
+3. **パッケージ化されていない拡張機能を読み込む** から `manifest.json` が入っているフォルダを選択。
 4. *（任意）* **`Cmd + Shift + B`**（Windows/Linux は `Ctrl + Shift + B`）で上部の標準ブックマークバーを非表示にできます。
 
 ## パッケージ作成

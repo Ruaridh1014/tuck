@@ -12,6 +12,7 @@ ZIP_PATH="$OUT_DIR/tuck-v${VERSION}.zip"
 rm -f "$ZIP_PATH"
 
 zip -r -X "$ZIP_PATH" \
+  LICENSE \
   manifest.json \
   background.js \
   content.js \

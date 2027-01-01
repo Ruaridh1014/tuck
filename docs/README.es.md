@@ -28,6 +28,16 @@
 
 ---
 
+## Capturas de pantalla
+
+Las capturas muestran la interfaz en inglés.
+
+| Barra lateral de marcadores | Nueva pestaña |
+| --- | --- |
+| <a href="screenshots/01-sidebar-cascade.png"><img src="screenshots/01-sidebar-cascade.png" width="400" alt="Barra lateral en inglés con menús de marcadores en cascada"></a> | <a href="screenshots/02-newtab-home.png"><img src="screenshots/02-newtab-home.png" width="400" alt="Nueva pestaña en inglés con accesos directos, reloj y fecha"></a> |
+| **Personalización de inicio** | **Vista previa en Ajustes** |
+| <a href="screenshots/03-newtab-customize.png"><img src="screenshots/03-newtab-customize.png" width="400" alt="Panel de personalización de inicio en inglés"></a> | <a href="screenshots/04-options-live-preview.png"><img src="screenshots/04-options-live-preview.png" width="400" alt="Página de ajustes en inglés con vista previa interactiva de la barra lateral"></a> |
+
 ## Características principales
 
 - **Funciona en todas partes**: en páginas web mediante Shadow DOM cerrado e `iframe` aislado (`use_dynamic_url: true`); nueva pestaña minimalista sin conexión al estilo Chrome (buscador con `chrome.search.query`, accesos directos, fondos locales en `IndexedDB`, reloj y fecha unificados e interruptor real para restaurar la página nativa); en páginas restringidas pulsa el icono o **`Alt + Shift + B`** para abrir el `sidePanel` nativo.
@@ -42,9 +52,9 @@
 
 ## Instalación (Modo desarrollador)
 
-1. `git clone https://github.com/Ruaridh1014/tuck.git`
+1. Descarga y descomprime el ZIP de la extensión desde la [versión más reciente en GitHub](https://github.com/Ruaridh1014/tuck/releases/latest) o ejecuta `git clone https://github.com/Ruaridh1014/tuck.git`.
 2. Abre `chrome://extensions` (o `brave://extensions`) y activa el **Modo de desarrollador**.
-3. Haz clic en **Cargar descomprimida** y elige la carpeta `tuck`.
+3. Haz clic en **Cargar descomprimida** y elige la carpeta que contiene `manifest.json`.
 4. *(Opcional)* Pulsa **`Cmd + Shift + B`** (`Ctrl + Shift + B` en Windows/Linux) para ocultar la barra superior del navegador.
 
 ## Empaquetado

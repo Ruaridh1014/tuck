@@ -28,6 +28,16 @@
 
 ---
 
+## 界面截图
+
+截图使用英文界面。
+
+| 侧边书签栏 | 新标签页 |
+| --- | --- |
+| <a href="screenshots/01-sidebar-cascade.png"><img src="screenshots/01-sidebar-cascade.png" width="400" alt="英文侧边书签栏及多级文件夹菜单"></a> | <a href="screenshots/02-newtab-home.png"><img src="screenshots/02-newtab-home.png" width="400" alt="带快捷方式、时钟与日期的英文新标签页"></a> |
+| **自定义主页** | **设置页实时预览** |
+| <a href="screenshots/03-newtab-customize.png"><img src="screenshots/03-newtab-customize.png" width="400" alt="英文自定义主页抽屉"></a> | <a href="screenshots/04-options-live-preview.png"><img src="screenshots/04-options-live-preview.png" width="400" alt="带交互式侧栏预览的英文设置页"></a> |
+
 ## 核心特性
 
 - **全场景覆盖（含新标签页与受限内置页）**
@@ -59,13 +69,13 @@
 
 ## 本地安装
 
-1. 克隆或下载本仓库：
+1. 从 [GitHub 最新发行版](https://github.com/Ruaridh1014/tuck/releases/latest) 下载并解压扩展 ZIP，也可以克隆本仓库：
    ```bash
    git clone https://github.com/Ruaridh1014/tuck.git
    ```
 2. 打开 `brave://extensions`（或 `chrome://extensions` / `edge://extensions`）。
 3. 开启右上角 **开发者模式**。
-4. 点击 **加载已解压的扩展程序**，选择克隆后的 `tuck` 目录。
+4. 点击 **加载已解压的扩展程序**，选择包含 `manifest.json` 的目录。
 5. *（可选）* 按 **`Cmd + Shift + B`**（Windows/Linux 为 `Ctrl + Shift + B`）隐藏顶部原生书签栏。
 6. *（可选）* 前往 `chrome://extensions/shortcuts` 自定义 **`Alt + Shift + B`** 兜底快捷键。
 

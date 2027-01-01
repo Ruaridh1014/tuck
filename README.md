@@ -28,6 +28,16 @@
 
 ---
 
+**[Download for Chrome, Brave, and Edge](https://github.com/Ruaridh1014/tuck/releases/latest)**
+
+## Screenshots
+
+| Edge bookmarks bar | New Tab |
+| --- | --- |
+| <a href="docs/screenshots/01-sidebar-cascade.png"><img src="docs/screenshots/01-sidebar-cascade.png" width="400" alt="English sidebar with open cascading bookmark folders"></a> | <a href="docs/screenshots/02-newtab-home.png"><img src="docs/screenshots/02-newtab-home.png" width="400" alt="English New Tab with shortcuts, clock, and date"></a> |
+| **Customize Home** | **Settings live preview** |
+| <a href="docs/screenshots/03-newtab-customize.png"><img src="docs/screenshots/03-newtab-customize.png" width="400" alt="English Customize Home drawer"></a> | <a href="docs/screenshots/04-options-live-preview.png"><img src="docs/screenshots/04-options-live-preview.png" width="400" alt="English Settings page with an interactive sidebar preview"></a> |
+
 ## Features
 
 - **Works everywhere — including New Tab & restricted pages**
@@ -60,13 +70,13 @@
 
 ## Installation (Developer Mode)
 
-1. Clone or download this repository:
+1. Download and extract the extension ZIP from the [latest GitHub Release](https://github.com/Ruaridh1014/tuck/releases/latest), or clone the repository:
    ```bash
    git clone https://github.com/Ruaridh1014/tuck.git
    ```
 2. Open `chrome://extensions` (or `brave://extensions` / `edge://extensions`).
 3. Enable **Developer mode**.
-4. Click **Load unpacked** and select the cloned `tuck` folder.
+4. Click **Load unpacked** and select the folder containing `manifest.json`.
 5. *(Optional)* Press **`Cmd + Shift + B`** (`Ctrl + Shift + B` on Windows/Linux) to hide the browser's top bookmarks bar.
 6. *(Optional)* Customize the **`Alt + Shift + B`** Side Panel shortcut at `chrome://extensions/shortcuts`.
 
@@ -76,7 +86,7 @@
 bash scripts/package.sh
 ```
 
-Generates `dist/tuck-v<version>.zip` with runtime files only (automatically excludes `.git/`, `docs/`, `scripts/`, `SPEC.md`, `AGENTS.md`, and `icons/icon-1024.png`).
+Generates `dist/tuck-v<version>.zip` with the extension files and MIT license. The ZIP excludes `.git/`, `docs/`, `scripts/`, `SPEC.md`, `AGENTS.md`, and `icons/icon-1024.png`.
 
 ## Permissions
 
