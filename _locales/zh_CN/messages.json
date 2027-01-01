@@ -3,12 +3,12 @@
     "message": "Tuck 折签 — 侧边书签栏"
   },
   "extDescription": {
-    "message": "把原生书签栏优雅地挪到侧边。贴边隐藏悬停滑出或常驻细栏，支持级联二级菜单与新标签页全覆盖，极速、纯离线、隐私优先。"
+    "message": "将书签移到浏览器侧边。支持拖动调整宽度、级联文件夹和设置实时预览。"
   },
   "actionTitle": {
-    "message": "Tuck 折签 — 打开侧栏（受限页面兜底）"
+    "message": "打开 Tuck 侧边栏"
   },
   "cmdToggleSidePanel": {
-    "message": "打开 Tuck 侧边书签栏（设置页等受限页面兜底）"
+    "message": "打开 Tuck 侧边栏"
   }
 }

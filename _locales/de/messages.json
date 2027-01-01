@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Seitliche Lesezeichenleiste"
+  },
+  "extDescription": {
+    "message": "Lesezeichen am Browserrand mit verstellbarer Breite, verschachtelten Ordnern und Live-Vorschau in den Einstellungen."
+  },
+  "actionTitle": {
+    "message": "Tuck-Seitenleiste öffnen"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Tuck-Seitenleiste öffnen"
+  }
+}

@@ -150,6 +150,10 @@ body.opt-body .tuck-root[data-side="right"] .tuck-rail {
   padding-top: 4px;
 }
 
+.opt-row[hidden] { display: none; }
+
+.opt-row > a.tuck-btn { text-decoration: none; }
+
 .opt-row:last-child {
   padding-bottom: 2px;
 }

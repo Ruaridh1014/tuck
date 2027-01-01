@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — サイドブックマークバー"
+  },
+  "extDescription": {
+    "message": "ブックマークをブラウザの端へ。幅調整、階層フォルダ、設定のリアルタイムプレビューに対応。"
+  },
+  "actionTitle": {
+    "message": "Tuck サイドパネルを開く"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Tuck サイドパネルを開く"
+  }
+}

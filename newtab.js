@@ -2,6 +2,7 @@
 // Zero external requests, zero innerHTML. Local wallpapers in IndexedDB; search via chrome.search.
 
 import { mountTuckSidebar } from './shared/tuck-ui.js';
+import { newTabRouting } from './shared/newtab-routing.js';
 import { loadSettings, updateSettings, onSettingsChanged, applyThemeAttribute, watchSystemTheme } from './shared/settings.js';
 import { getFaviconUrl, isNavigableUrl } from './shared/bookmarks-client.js';
 import {
@@ -20,6 +21,12 @@ const SVG_NS = 'http://www.w3.org/2000/svg';
 
 const $ = (id) => (typeof document !== 'undefined' ? document.getElementById(id) : null);
 const $$ = (sel) => (typeof document !== 'undefined' ? Array.from(document.querySelectorAll(sel)) : []);
+
+if (!newTabRouting) {
+  $('ntp-override-settings')?.remove();
+  $('ntp-override-divider')?.remove();
+  $('ntp-onboarding')?.remove();
+}
 
 const bgEl = $('ntp-bg');
 const wpImg = $('ntp-wallpaper-img');
@@ -378,8 +385,8 @@ function applyLocale(s) {
 function applyControls(s) {
   applyThemeAttribute(s.theme, document.documentElement, s.customBgColor);
 
-  toggleEnable.checked = s.enableCustomNewtab;
-  openNativeBtn.hidden = s.enableCustomNewtab;
+  if (toggleEnable) toggleEnable.checked = s.enableCustomNewtab;
+  if (openNativeBtn) openNativeBtn.hidden = s.enableCustomNewtab;
 
   for (const btn of themeBtns) {
     btn.classList.toggle('is-selected', btn.dataset.themeVal === s.theme);

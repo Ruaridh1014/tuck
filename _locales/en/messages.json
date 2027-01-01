@@ -3,12 +3,12 @@
     "message": "Tuck — Edge Bookmarks Bar"
   },
   "extDescription": {
-    "message": "Native-style vertical bookmarks bar tucked at the edge of your browser. Fast, 100% offline, privacy-first, with smooth cascading folders."
+    "message": "Keep your bookmarks at the browser edge with a resizable sidebar, cascading folders, and a live settings preview."
   },
   "actionTitle": {
-    "message": "Tuck — Open Side Panel (Fallback)"
+    "message": "Open Tuck side panel"
   },
   "cmdToggleSidePanel": {
-    "message": "Open Tuck bookmarks side panel (fallback for restricted pages)"
+    "message": "Open Tuck side panel"
   }
 }

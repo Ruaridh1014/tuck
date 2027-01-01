@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — شريط الإشارات الجانبي"
+  },
+  "extDescription": {
+    "message": "اعرض إشاراتك المرجعية عند حافة المتصفح مع عرض قابل للتعديل ومجلدات متداخلة ومعاينة فورية للإعدادات."
+  },
+  "actionTitle": {
+    "message": "فتح لوحة Tuck الجانبية"
+  },
+  "cmdToggleSidePanel": {
+    "message": "فتح لوحة Tuck الجانبية"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Barra laterale dei preferiti"
+  },
+  "extDescription": {
+    "message": "Preferiti al bordo del browser, con larghezza regolabile, cartelle a cascata e anteprima in tempo reale."
+  },
+  "actionTitle": {
+    "message": "Apri il pannello laterale di Tuck"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Apri il pannello laterale di Tuck"
+  }
+}

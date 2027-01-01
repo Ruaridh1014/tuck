@@ -96,9 +96,9 @@
     </section>
 
     <section class="opt-card">
-      <h2 class="opt-card-title" data-i18n="optCardNewtab">新标签页（主页）</h2>
+      <h2 class="opt-card-title" id="opt-home-title" data-i18n="optCardNewtab">新标签页（主页）</h2>
 
-      <div class="opt-row">
+      <div class="opt-row" id="opt-newtab-routing" hidden>
         <div>
           <div class="opt-label" data-i18n="optEnableNewtabLabel">启用 Tuck 主页</div>
           <div class="opt-desc" data-i18n="optEnableNewtabDesc">开启后，新开标签页会显示 Chrome 同款极简主页（含默认搜索引擎搜索框、常用网站/自定义快捷方式与原生侧栏），且无底部页脚白条。关闭后立即恢复浏览器原生主页。</div>
@@ -106,6 +106,11 @@
         <label class="opt-switch">
           <input type="checkbox" id="opt-enable-newtab" data-i18n-aria="optEnableNewtabLabel" aria-label="启用 Tuck 主页">
         </label>
+      </div>
+
+      <div class="opt-row" id="opt-manual-home" hidden>
+        <div class="opt-desc" data-i18n="optManualHomeDesc">在独立标签页打开 Tuck 主页，浏览器新标签页照常使用。</div>
+        <a class="tuck-btn opt-mini-btn" href="newtab.html" target="_blank" rel="noopener" data-i18n="optOpenHome">打开 Tuck 主页</a>
       </div>
     </section>
 

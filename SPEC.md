@@ -79,5 +79,7 @@
     - `scripts/package.sh` 打包产物校验通过（27 个文件，不含 `.git` / `docs` / `scripts` / `SPEC.md` / `AGENTS.md` / `icon-1024.png`）。
 
 ### 待人工确认与上架准备
+- Chrome 网上应用店版使用 `bash scripts/package.sh --chrome-web-store` 单独打包。该发行包不含自动新标签页跳转逻辑，在 Tuck 设置中可手动打开独立的 Tuck 主页。GitHub 版沿用可开关的自动跳转。
+- 商店版标题与短描述使用 Chromium 的 `_locales` 机制，商店后台长介绍见 [store/listing.md](store/listing.md)。
 - [ ] 在个人日常 Brave profile（`brave://extensions` 开发者模式）加载本目录，人工体验真实书签库下的触控板/鼠标悬停手感、个人常用网站 `_favicon`、上传本地壁纸效果及 `brave://settings` 下工具栏图标 / `Alt + Shift + B` 原生 `sidePanel` 唤起。
 - [ ] Chrome Web Store 上架前素材：商店宣传图/截图（1280×800）、将 [`docs/privacy.md`](docs/privacy.md) 部署为可访问的隐私政策页面 URL。

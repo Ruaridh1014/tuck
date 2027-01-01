@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Thanh dấu trang bên"
+  },
+  "extDescription": {
+    "message": "Đưa dấu trang ra cạnh trình duyệt với chiều rộng tùy chỉnh, thư mục nhiều cấp và bản xem trước cài đặt trực tiếp."
+  },
+  "actionTitle": {
+    "message": "Mở bảng điều khiển bên Tuck"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Mở bảng điều khiển bên Tuck"
+  }
+}

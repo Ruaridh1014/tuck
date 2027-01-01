@@ -9,6 +9,7 @@ import {
   watchSystemTheme
 } from './shared/settings.js';
 import { mountTuckSidebar } from './shared/tuck-ui.js';
+import { newTabRouting } from './shared/newtab-routing.js';
 import {
   createTranslator,
   applyDocumentLocale,
@@ -26,7 +27,7 @@ const delayInput = document.getElementById('opt-delay');
 const delayVal = document.getElementById('opt-delay-val');
 const hotspotInput = document.getElementById('opt-hotspot');
 const hotspotVal = document.getElementById('opt-hotspot-val');
-const enableNewtabInput = document.getElementById('opt-enable-newtab');
+const enableNewtabInput = newTabRouting ? document.getElementById('opt-enable-newtab') : null;
 const langPickerEl = document.getElementById('opt-language-picker');
 const customBgInput = document.getElementById('opt-custom-bg');
 const customBgLabel = document.getElementById('opt-custom-bg-label');
@@ -35,6 +36,15 @@ const resetBtn = document.getElementById('opt-reset');
 const statusEl = document.getElementById('opt-status');
 const rowPinnedStyle = document.getElementById('row-pinned-style');
 const segmentedGroups = Array.from(document.querySelectorAll('.opt-segmented'));
+
+if (newTabRouting) {
+  document.getElementById('opt-newtab-routing').hidden = false;
+  document.getElementById('opt-manual-home').remove();
+} else {
+  document.getElementById('opt-newtab-routing').remove();
+  document.getElementById('opt-home-title').dataset.i18n = 'optManualHomeTitle';
+  document.getElementById('opt-manual-home').hidden = false;
+}
 
 let current = { ...DEFAULT_SETTINGS };
 let renderedLang = null;
@@ -126,7 +136,7 @@ function render(s) {
   delayVal.textContent = `${s.hoverDelayMs}ms`;
   hotspotInput.value = String(s.hotspotWidth);
   hotspotVal.textContent = `${s.hotspotWidth}px`;
-  enableNewtabInput.checked = s.enableCustomNewtab;
+  if (enableNewtabInput) enableNewtabInput.checked = s.enableCustomNewtab;
 
   rowPinnedStyle.style.opacity = s.displayMode === 'pinned' ? '1' : '0.55';
   updatePreviewBar(s);
@@ -177,7 +187,7 @@ previewToggleBtn.addEventListener('click', () => {
   }
 });
 
-enableNewtabInput.addEventListener('change', async () => {
+enableNewtabInput?.addEventListener('change', async () => {
   const next = await updateSettings({ enableCustomNewtab: enableNewtabInput.checked });
   render(next);
   flashStatus(next.enableCustomNewtab ? t('ntpToastEnabled') : t('ntpToastDisabled'));

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Yer İşaretleri Kenar Çubuğu"
+  },
+  "extDescription": {
+    "message": "Yer işaretlerini tarayıcının kenarına taşıyın. Genişliği ayarlayın, iç içe klasörleri açın ve ayarları anında görün."
+  },
+  "actionTitle": {
+    "message": "Tuck yan panelini aç"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Tuck yan panelini aç"
+  }
+}

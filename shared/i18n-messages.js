@@ -166,6 +166,9 @@ export const MESSAGES = {
     "optHotspotLabel": "边缘热区宽度",
     "optHotspotDesc": "贴边隐藏状态下响应鼠标滑入的透明热区宽度。",
     "optCardNewtab": "新标签页（主页）",
+    "optManualHomeTitle": "Tuck 主页",
+    "optManualHomeDesc": "在独立标签页打开 Tuck 主页，浏览器新标签页照常使用。",
+    "optOpenHome": "打开 Tuck 主页",
     "optEnableNewtabLabel": "启用 Tuck 主页",
     "optEnableNewtabDesc": "开启后，新开标签页会显示 Chrome 同款极简主页（含默认搜索引擎搜索框、常用网站/自定义快捷方式与原生侧栏），且无底部页脚白条。关闭后立即恢复浏览器原生主页。",
     "optCardAppearance": "外观与语言",
@@ -205,7 +208,7 @@ export const MESSAGES = {
     "optPrivacy2": "数据与宿主页隔离：content.js 仅挂载边缘触发条，绝不读取网页正文、Cookie 或书签数据；书签与图标运行在独立扩展 iframe 中，并启用 use_dynamic_url: true 防指纹探测。",
     "optPrivacy3": "本地缓存与存储：网站图标仅走 Chromium 内置 _favicon 本地缓存；自定义壁纸保存在本地 IndexedDB，设置与快捷方式保存在 chrome.storage.local。",
     "optPrivacy4": "安全搜索与脚本拦截：主页搜索框仅通过官方 chrome.search.query 调用浏览器默认搜索引擎；拦截 javascript: 脚本书签直接执行，仅允许右键复制网址。",
-    "optPrivacy5": "动态主页与纯离线多语言：主页采用动态跳转而非 chrome_url_overrides，可随时一键恢复原生主页（如底部出现浏览器页脚白条，右键该白条即可隐藏）；132 个国家/地区选项、19 套语言包与全球日期/时钟格式均 100% 离线内置。"
+    "optPrivacy5": "132 个国家和地区选项、19 套界面语言和时钟日期格式均在本地运行。"
   },
   "zh-Hant": {
     "barAria": "Tuck 書籤列",
@@ -371,6 +374,9 @@ export const MESSAGES = {
     "optHotspotLabel": "邊緣熱區寬度",
     "optHotspotDesc": "貼邊隱藏狀態下感應滑入的透明熱區寬度。",
     "optCardNewtab": "新分頁（首頁）",
+    "optManualHomeTitle": "Tuck 首頁",
+    "optManualHomeDesc": "在獨立分頁開啟 Tuck 首頁，瀏覽器新分頁照常使用。",
+    "optOpenHome": "開啟 Tuck 首頁",
     "optEnableNewtabLabel": "啟用 Tuck 首頁",
     "optEnableNewtabDesc": "開啟後新開分頁顯示 Chrome 同款極簡首頁（無底部頁尾白條），關閉後立即恢復瀏覽器原生首頁。",
     "optCardAppearance": "外觀與語言",
@@ -410,7 +416,7 @@ export const MESSAGES = {
     "optPrivacy2": "資料隔離：content.js 僅掛載邊緣熱區，絕不讀取網頁內容、Cookie 或書籤；書籤與圖示執行於獨立擴充功能 iframe 並啟用 use_dynamic_url: true。",
     "optPrivacy3": "本機快取與儲存：網站圖示僅透過 Chromium 內建 _favicon 讀取；自訂桌布存於本機 IndexedDB，設定與捷徑存於 chrome.storage.local。",
     "optPrivacy4": "安全搜尋與指令碼攔截：首頁搜尋框僅透過 chrome.search.query 呼叫瀏覽器預設搜尋引擎；攔截 javascript: 書籤直接執行，僅可右鍵複製網址。",
-    "optPrivacy5": "動態首頁與離線多語言：採用動態跳轉而非 chrome_url_overrides，可隨時恢復原生首頁（若底部出現白色頁尾列，右鍵即可隱藏）；132 個國家/地區選項、19 套語言包與全球日期格式皆 100% 離線內建。"
+    "optPrivacy5": "132 個國家與地區選項、19 套介面語言以及時鐘日期格式皆可離線使用。"
   },
   "en": {
     "barAria": "Tuck Bookmarks Bar",
@@ -576,6 +582,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Edge Hotspot Width",
     "optHotspotDesc": "Invisible trigger strip width along the window edge.",
     "optCardNewtab": "New Tab Page",
+    "optManualHomeTitle": "Tuck Home",
+    "optManualHomeDesc": "Open Tuck Home in a separate tab while keeping your browser’s default New Tab page.",
+    "optOpenHome": "Open Tuck Home",
     "optEnableNewtabLabel": "Enable Tuck Home",
     "optEnableNewtabDesc": "Shows a Chrome-style minimal page using your default search engine with no footer bar. Turn off to restore browser default.",
     "optCardAppearance": "Appearance & Language",
@@ -615,7 +624,7 @@ export const MESSAGES = {
     "optPrivacy2": "Host isolation: content.js mounts only a tiny edge trigger and never reads page DOM, cookies, or bookmarks. Bookmarks and icons run in an isolated extension iframe with use_dynamic_url: true.",
     "optPrivacy3": "Local cache & storage: Favicons come solely from Chromium’s local _favicon cache. Custom wallpapers live in local IndexedDB, and settings/shortcuts stay in chrome.storage.local.",
     "optPrivacy4": "Safe search & bookmarklets: The Home search box delegates solely to your default search engine via chrome.search.query. javascript: bookmarklets are blocked from running directly (right-click to copy URL).",
-    "optPrivacy5": "Dynamic Home & offline i18n: Uses conditional tab redirect instead of chrome_url_overrides so you can switch back to the default New Tab anytime (if a white footer bar appears, right-click it to hide). All 132 locales, 19 UI packs, and Intl.DateTimeFormat presets run 100% offline."
+    "optPrivacy5": "All 132 country and region options, 19 interface languages, and clock and date formats work offline."
   },
   "ja": {
     "barAria": "Tuck ブックマークバー",
@@ -781,6 +790,9 @@ export const MESSAGES = {
     "optHotspotLabel": "トリガー幅",
     "optHotspotDesc": "端の透明反応エリアの幅。",
     "optCardNewtab": "新しいタブ（ホーム）",
+    "optManualHomeTitle": "Tuck ホーム",
+    "optManualHomeDesc": "ブラウザ標準の新しいタブはそのまま、Tuck ホームを別タブで開きます。",
+    "optOpenHome": "Tuck ホームを開く",
     "optEnableNewtabLabel": "Tuck ホームを有効にする",
     "optEnableNewtabDesc": "既定の検索エンジンに対応したシンプルなホーム画面を表示します（下部フッターなし）。",
     "optCardAppearance": "外観と言語",
@@ -820,7 +832,7 @@ export const MESSAGES = {
     "optPrivacy2": "データ隔離：content.js はページ本文・Cookie・ブックマークを読みません。UI は隔離された拡張 iframe と use_dynamic_url: true で動作します。",
     "optPrivacy3": "ローカル保存：アイコンは内蔵 _favicon キャッシュのみ使用。壁紙は IndexedDB、設定とショートカットは chrome.storage.local に保存します。",
     "optPrivacy4": "安全な検索とスクリプト保護：検索は公式 chrome.search.query 経由で既定エンジンを使用。javascript: ブックマークレットの直接実行をブロックします。",
-    "optPrivacy5": "動的ホームと完全オフライン多言語：chrome_url_overrides を使わない動的リダイレクトでいつでも標準ホームへ戻せます（白いフッターが出る場合は右クリックで非表示）。132 地域・19 言語パック・日付形式はすべてオフライン内蔵です。"
+    "optPrivacy5": "132 の国・地域の選択肢、19 の表示言語、時刻と日付の形式はすべてオフラインで使えます。"
   },
   "ko": {
     "barAria": "Tuck 북마크 바",
@@ -986,6 +998,9 @@ export const MESSAGES = {
     "optHotspotLabel": "감지 영역 너비",
     "optHotspotDesc": "가장자리 투명 감지 영역.",
     "optCardNewtab": "새 탭 페이지",
+    "optManualHomeTitle": "Tuck 홈",
+    "optManualHomeDesc": "브라우저의 기본 새 탭은 그대로 두고 별도 탭에서 Tuck 홈을 엽니다.",
+    "optOpenHome": "Tuck 홈 열기",
     "optEnableNewtabLabel": "Tuck 홈 사용",
     "optEnableNewtabDesc": "기본 검색 엔진을 사용하는 깔끔한 홈 화면.",
     "optCardAppearance": "모양 및 언어",
@@ -1025,7 +1040,7 @@ export const MESSAGES = {
     "optPrivacy2": "호스트 격리: content.js는 페이지 DOM·쿠키·북마크를 읽지 않으며, 북마크 UI는 use_dynamic_url: true 격리 iframe에서 실행됩니다.",
     "optPrivacy3": "로컬 저장소: 아이콘은 내장 _favicon 캐시만 사용하며, 배경화면은 IndexedDB에, 설정은 chrome.storage.local에 저장됩니다.",
     "optPrivacy4": "안전한 검색 및 스크립트 차단: chrome.search.query로 기본 검색엔진만 호출하며 javascript: 북마크릿 직접 실행을 차단합니다.",
-    "optPrivacy5": "동적 홈 및 오프라인 다국어: chrome_url_overrides 없이 언제든 기본 새 탭으로 복구할 수 있으며(흰색 바닥글은 우클릭으로 숨김), 132개 지역과 19개 언어 팩이 오프라인으로 내장되어 있습니다."
+    "optPrivacy5": "132개 국가 및 지역 옵션, 19개 인터페이스 언어와 날짜 및 시간 형식을 오프라인에서 사용할 수 있습니다."
   },
   "es": {
     "barAria": "Barra de marcadores Tuck",
@@ -1191,6 +1206,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Zona activa",
     "optHotspotDesc": "Ancho del área sensible.",
     "optCardNewtab": "Nueva pestaña",
+    "optManualHomeTitle": "Inicio de Tuck",
+    "optManualHomeDesc": "Abre el inicio de Tuck en otra pestaña y conserva la página de nueva pestaña de tu navegador.",
+    "optOpenHome": "Abrir el inicio de Tuck",
     "optEnableNewtabLabel": "Activar inicio Tuck",
     "optEnableNewtabDesc": "Inicio estilo Chrome con tu buscador predeterminado.",
     "optCardAppearance": "Apariencia e idioma",
@@ -1230,7 +1248,7 @@ export const MESSAGES = {
     "optPrivacy2": "Aislamiento: content.js solo crea una franja de borde y nunca lee el DOM, cookies ni marcadores. La barra usa un iframe aislado con use_dynamic_url: true.",
     "optPrivacy3": "Almacenamiento local: iconos desde caché _favicon integrada; fondos en IndexedDB y ajustes en chrome.storage.local.",
     "optPrivacy4": "Búsqueda y scripts seguros: chrome.search.query usa tu buscador predeterminado; los bookmarklets javascript: están bloqueados.",
-    "optPrivacy5": "Inicio dinámico e i18n sin conexión: redirección condicional en lugar de chrome_url_overrides (si aparece una barra inferior blanca, clic derecho para ocultarla). 132 regiones y 19 idiomas funcionan 100% sin conexión."
+    "optPrivacy5": "Las 132 opciones de país y región, los 19 idiomas y los formatos de fecha y hora funcionan sin conexión."
   },
   "fr": {
     "barAria": "Barre de favoris Tuck",
@@ -1396,6 +1414,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Zone active",
     "optHotspotDesc": "Largeur sensible au bord.",
     "optCardNewtab": "Nouvel onglet",
+    "optManualHomeTitle": "Accueil Tuck",
+    "optManualHomeDesc": "Ouvrez l’accueil Tuck dans un onglet séparé et conservez la page de nouvel onglet de votre navigateur.",
+    "optOpenHome": "Ouvrir l’accueil Tuck",
     "optEnableNewtabLabel": "Activer l’accueil Tuck",
     "optEnableNewtabDesc": "Page style Chrome sans barre inférieure.",
     "optCardAppearance": "Apparence et langue",
@@ -1435,7 +1456,7 @@ export const MESSAGES = {
     "optPrivacy2": "Isolation : content.js ne lit jamais le DOM, les cookies ni les favoris. L’interface tourne dans un iframe isolé avec use_dynamic_url: true.",
     "optPrivacy3": "Stockage local : icônes issues du cache _favicon intégré ; fonds dans IndexedDB et réglages dans chrome.storage.local.",
     "optPrivacy4": "Recherche et scripts sûrs : chrome.search.query utilise votre moteur par défaut ; l’exécution directe des bookmarklets javascript: est bloquée.",
-    "optPrivacy5": "Accueil dynamique et i18n hors ligne : redirection conditionnelle au lieu de chrome_url_overrides (clic droit sur la barre blanche inférieure pour la masquer). 132 régions et 19 langues intégrées 100% hors ligne."
+    "optPrivacy5": "Les 132 options de pays et de région, les 19 langues d’interface et les formats de date et d’heure sont utilisables hors ligne."
   },
   "de": {
     "barAria": "Tuck Lesezeichenleiste",
@@ -1601,6 +1622,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Randzone",
     "optHotspotDesc": "Aktive Breite am Rand.",
     "optCardNewtab": "Neuer Tab",
+    "optManualHomeTitle": "Tuck-Startseite",
+    "optManualHomeDesc": "Öffne die Tuck-Startseite in einem eigenen Tab. Die Standardseite für neue Tabs bleibt erhalten.",
+    "optOpenHome": "Tuck-Startseite öffnen",
     "optEnableNewtabLabel": "Tuck Startseite aktivieren",
     "optEnableNewtabDesc": "Ohne weiße Browser-Fußzeile.",
     "optCardAppearance": "Design & Sprache",
@@ -1640,7 +1664,7 @@ export const MESSAGES = {
     "optPrivacy2": "Isolation: content.js liest niemals DOM, Cookies oder Lesezeichen. UI läuft im isolierten iframe mit use_dynamic_url: true.",
     "optPrivacy3": "Lokal gespeichert: Icons aus dem lokalen _favicon-Cache, Hintergründe in IndexedDB, Einstellungen in chrome.storage.local.",
     "optPrivacy4": "Sichere Suche & Skriptschutz: chrome.search.query nutzt die Standardsuchmaschine; javascript:-Bookmarklets werden blockiert.",
-    "optPrivacy5": "Dynamisches Home & Offline-Sprachen: Bedingte Weiterleitung statt chrome_url_overrides (weiße Fußzeile per Rechtsklick ausblenden). 132 Regionen und 19 Sprachpakete laufen 100% offline."
+    "optPrivacy5": "Alle 132 Länder- und Regionsoptionen, 19 Oberflächensprachen und Datums- und Uhrzeitformate funktionieren offline."
   },
   "pt": {
     "barAria": "Barra Tuck",
@@ -1806,6 +1830,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Área ativa",
     "optHotspotDesc": "Largura sensível.",
     "optCardNewtab": "Nova aba",
+    "optManualHomeTitle": "Início do Tuck",
+    "optManualHomeDesc": "Abra o início do Tuck em uma aba separada e mantenha a página de nova aba do navegador.",
+    "optOpenHome": "Abrir o início do Tuck",
     "optEnableNewtabLabel": "Ativar início Tuck",
     "optEnableNewtabDesc": "Sem barra inferior branca.",
     "optCardAppearance": "Aparência e idioma",
@@ -1845,7 +1872,7 @@ export const MESSAGES = {
     "optPrivacy2": "Isolamento: content.js nunca lê DOM, cookies ou favoritos. A barra roda em iframe isolado com use_dynamic_url: true.",
     "optPrivacy3": "Armazenamento local: ícones via cache local _favicon; papéis de parede em IndexedDB e ajustes em chrome.storage.local.",
     "optPrivacy4": "Busca e scripts seguros: chrome.search.query usa o buscador padrão; bookmarklets javascript: são bloqueados.",
-    "optPrivacy5": "Início dinâmico e i18n offline: redirecionamento condicional em vez de chrome_url_overrides (barra branca inferior ocultável com botão direito). 132 regiões e 19 pacotes offline."
+    "optPrivacy5": "As 132 opções de país e região, os 19 idiomas e os formatos de data e hora funcionam offline."
   },
   "ru": {
     "barAria": "Панель закладок Tuck",
@@ -2011,6 +2038,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Зона края",
     "optHotspotDesc": "Ширина чувствительной зоны.",
     "optCardNewtab": "Новая вкладка",
+    "optManualHomeTitle": "Главная Tuck",
+    "optManualHomeDesc": "Откройте главную Tuck в отдельной вкладке. Стандартная страница новой вкладки сохранится.",
+    "optOpenHome": "Открыть главную Tuck",
     "optEnableNewtabLabel": "Включить главную Tuck",
     "optEnableNewtabDesc": "Без нижней белой полосы.",
     "optCardAppearance": "Вид и язык",
@@ -2050,7 +2080,7 @@ export const MESSAGES = {
     "optPrivacy2": "Изоляция: content.js не читает DOM, cookies или закладки. Интерфейс работает в изолированном iframe с use_dynamic_url: true.",
     "optPrivacy3": "Локальное хранение: иконки из кэша _favicon, обои в IndexedDB, настройки в chrome.storage.local.",
     "optPrivacy4": "Безопасный поиск и скрипты: chrome.search.query вызывает поисковик по умолчанию; запуск javascript: закладок заблокирован.",
-    "optPrivacy5": "Динамическая главная и офлайн-языки: условный переход вместо chrome_url_overrides (белую нижнюю панель можно скрыть правым кликом). 132 региона и 19 языков полностью офлайн."
+    "optPrivacy5": "Все 132 варианта стран и регионов, 19 языков интерфейса и форматы даты и времени доступны офлайн."
   },
   "it": {
     "barAria": "Barra preferiti Tuck",
@@ -2216,6 +2246,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Zona bordo",
     "optHotspotDesc": "Larghezza sensibile.",
     "optCardNewtab": "Nuova scheda",
+    "optManualHomeTitle": "Home di Tuck",
+    "optManualHomeDesc": "Apri la home di Tuck in una scheda separata e mantieni la pagina Nuova scheda del browser.",
+    "optOpenHome": "Apri la home di Tuck",
     "optEnableNewtabLabel": "Attiva Home Tuck",
     "optEnableNewtabDesc": "Senza barra bianca inferiore.",
     "optCardAppearance": "Aspetto e lingua",
@@ -2255,7 +2288,7 @@ export const MESSAGES = {
     "optPrivacy2": "Isolamento: content.js non legge mai DOM, cookie o preferiti. Interfaccia in iframe isolato con use_dynamic_url: true.",
     "optPrivacy3": "Solo in locale: icone da cache _favicon, sfondi in IndexedDB, impostazioni in chrome.storage.local.",
     "optPrivacy4": "Ricerca e script sicuri: chrome.search.query usa il motore predefinito; bookmarklet javascript: bloccati.",
-    "optPrivacy5": "Home dinamica e i18n offline: reindirizzamento condizionale invece di chrome_url_overrides (clic destro sulla barra bianca inferiore per nasconderla). 132 regioni e 19 lingue offline."
+    "optPrivacy5": "Le 132 opzioni di paese e regione, le 19 lingue e i formati di data e ora funzionano offline."
   },
   "ar": {
     "barAria": "شريط إشارات Tuck",
@@ -2421,6 +2454,9 @@ export const MESSAGES = {
     "optHotspotLabel": "منطقة الحافة",
     "optHotspotDesc": "العرض الحساس.",
     "optCardNewtab": "صفحة جديدة",
+    "optManualHomeTitle": "صفحة Tuck الرئيسية",
+    "optManualHomeDesc": "افتح صفحة Tuck الرئيسية في علامة تبويب منفصلة مع الاحتفاظ بصفحة علامة التبويب الجديدة في المتصفح.",
+    "optOpenHome": "فتح صفحة Tuck الرئيسية",
     "optEnableNewtabLabel": "تفعيل صفحة Tuck",
     "optEnableNewtabDesc": "بدون شريط سفلي أبيض.",
     "optCardAppearance": "المظهر واللغة",
@@ -2460,7 +2496,7 @@ export const MESSAGES = {
     "optPrivacy2": "عزل البيانات: لا يقرأ content.js محتوى الصفحة أو الكوكيز أو الإشارات؛ تعمل الواجهة داخل iframe معزول مع use_dynamic_url: true.",
     "optPrivacy3": "تخزين محلي: الأيقونات من _favicon المحلي والخلفيات في IndexedDB والإعدادات في chrome.storage.local.",
     "optPrivacy4": "بحث وحماية آمنة: يستخدم chrome.search.query محرك البحث الافتراضي، ويتم حظر تنفيذ روابط javascript: مباشرة.",
-    "optPrivacy5": "رئيسية ديناميكية ولغات دون إنترنت: إعادة توجيه مشروطة بدل chrome_url_overrides (انقر بالزر الأيمن على الشريط الأبيض السفلي لإخفائه). 132 منطقة و19 حزمة لغة دون إنترنت."
+    "optPrivacy5": "تعمل خيارات البلدان والمناطق البالغ عددها 132 ولغات الواجهة البالغ عددها 19 وتنسيقات الوقت والتاريخ دون اتصال."
   },
   "nl": {
     "barAria": "Tuck bladwijzerbalk",
@@ -2626,6 +2662,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Randbreedte",
     "optHotspotDesc": "Gevoelig gebied.",
     "optCardNewtab": "Nieuw tabblad",
+    "optManualHomeTitle": "Tuck-startpagina",
+    "optManualHomeDesc": "Open de Tuck-startpagina in een apart tabblad en behoud de standaardpagina voor nieuwe tabbladen.",
+    "optOpenHome": "Tuck-startpagina openen",
     "optEnableNewtabLabel": "Tuck Startpagina",
     "optEnableNewtabDesc": "Zonder voettekstbalk.",
     "optCardAppearance": "Uiterlijk & taal",
@@ -2665,7 +2704,7 @@ export const MESSAGES = {
     "optPrivacy2": "Isolatie: content.js leest nooit DOM, cookies of bladwijzers. UI draait in een geïsoleerd iframe met use_dynamic_url: true.",
     "optPrivacy3": "Lokaal opgeslagen: iconen via _favicon-cache, achtergronden in IndexedDB en instellingen in chrome.storage.local.",
     "optPrivacy4": "Veilig zoeken & scripts: chrome.search.query gebruikt je standaard zoekmachine; javascript:-bookmarklets zijn geblokkeerd.",
-    "optPrivacy5": "Dynamische Home & offline talen: voorwaardelijke omleiding i.p.v. chrome_url_overrides (rechtermuisklik op witte voettekst om te verbergen). 132 regio’s en 19 taalpakketten offline."
+    "optPrivacy5": "Alle 132 landen- en regio-opties, 19 interfacetalen en datum- en tijdnotaties werken offline."
   },
   "pl": {
     "barAria": "Pasek Tuck",
@@ -2831,6 +2870,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Strefa",
     "optHotspotDesc": "Szerokość czujnika.",
     "optCardNewtab": "Nowa karta",
+    "optManualHomeTitle": "Strona główna Tuck",
+    "optManualHomeDesc": "Otwórz stronę Tuck w osobnej karcie i zachowaj domyślną stronę nowej karty przeglądarki.",
+    "optOpenHome": "Otwórz stronę Tuck",
     "optEnableNewtabLabel": "Włącz stronę Tuck",
     "optEnableNewtabDesc": "Bez białego paska na dole.",
     "optCardAppearance": "Wygląd i język",
@@ -2870,7 +2912,7 @@ export const MESSAGES = {
     "optPrivacy2": "Izolacja: content.js nie czyta DOM, cookies ani zakładek. Interfejs działa w izolowanym iframe z use_dynamic_url: true.",
     "optPrivacy3": "Lokalna pamięć: ikony z _favicon, tapety w IndexedDB, ustawienia w chrome.storage.local.",
     "optPrivacy4": "Bezpieczne wyszukiwanie i skrypty: chrome.search.query używa domyślnej wyszukiwarki; bookmarklety javascript: są blokowane.",
-    "optPrivacy5": "Dynamiczna strona główna i offline i18n: przekierowanie zamiast chrome_url_overrides (prawy klik ukrywa biały pasek stopki). 132 regiony i 19 języków offline."
+    "optPrivacy5": "Wszystkie 132 ustawienia kraju i regionu, 19 języków interfejsu oraz formaty daty i czasu działają offline."
   },
   "tr": {
     "barAria": "Tuck Yer İmleri",
@@ -3036,6 +3078,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Alan genişliği",
     "optHotspotDesc": "Hassas kenar.",
     "optCardNewtab": "Yeni Sekme",
+    "optManualHomeTitle": "Tuck Ana Sayfası",
+    "optManualHomeDesc": "Tarayıcının varsayılan yeni sekme sayfasını koruyarak Tuck Ana Sayfası’nı ayrı bir sekmede açın.",
+    "optOpenHome": "Tuck Ana Sayfası’nı aç",
     "optEnableNewtabLabel": "Tuck Ana Sayfa",
     "optEnableNewtabDesc": "Alt çubuksuz.",
     "optCardAppearance": "Görünüm & Dil",
@@ -3075,7 +3120,7 @@ export const MESSAGES = {
     "optPrivacy2": "İzolasyon: content.js sayfa içeriğini, çerezleri veya yer imlerini okumaz; arayüz use_dynamic_url: true ile izole iframe içinde çalışır.",
     "optPrivacy3": "Yerel depolama: simgeler _favicon önbelleğinden, duvar kağıtları IndexedDB’den, ayarlar chrome.storage.local’dan okunur.",
     "optPrivacy4": "Güvenli arama ve betik engeli: chrome.search.query varsayılan arama motorunu kullanır; javascript: betikleri engellenir.",
-    "optPrivacy5": "Dinamik ana sayfa ve çevrimdışı diller: chrome_url_overrides yerine koşullu yönlendirme (beyaz alt çubuğu gizlemek için sağ tıklayın). 132 bölge ve 19 dil çevrimdışıdır."
+    "optPrivacy5": "132 ülke ve bölge seçeneği, 19 arayüz dili ile tarih ve saat biçimleri çevrimdışı çalışır."
   },
   "vi": {
     "barAria": "Thanh dấu trang Tuck",
@@ -3241,6 +3286,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Vùng cảm ứng",
     "optHotspotDesc": "Chiều rộng cạnh.",
     "optCardNewtab": "Thẻ mới",
+    "optManualHomeTitle": "Trang chủ Tuck",
+    "optManualHomeDesc": "Mở trang chủ Tuck trong một thẻ riêng và giữ nguyên trang thẻ mới mặc định của trình duyệt.",
+    "optOpenHome": "Mở trang chủ Tuck",
     "optEnableNewtabLabel": "Bật trang chủ Tuck",
     "optEnableNewtabDesc": "Không có thanh trắng dưới.",
     "optCardAppearance": "Giao diện & ngôn ngữ",
@@ -3280,7 +3328,7 @@ export const MESSAGES = {
     "optPrivacy2": "Cô lập dữ liệu: content.js không đọc DOM, cookie hay dấu trang; giao diện chạy trong iframe cô lập với use_dynamic_url: true.",
     "optPrivacy3": "Lưu cục bộ: biểu tượng dùng _favicon nội bộ, hình nền trong IndexedDB, cài đặt trong chrome.storage.local.",
     "optPrivacy4": "Tìm kiếm & bảo vệ script: chrome.search.query dùng công cụ tìm kiếm mặc định; chặn chạy trực tiếp javascript:.",
-    "optPrivacy5": "Trang chủ động & ngôn ngữ ngoại tuyến: chuyển hướng có điều kiện thay vì chrome_url_overrides (nhấp phải thanh trắng phía dưới để ẩn). 132 vùng và 19 gói ngôn ngữ 100% ngoại tuyến."
+    "optPrivacy5": "Cả 132 tùy chọn quốc gia và vùng, 19 ngôn ngữ giao diện cùng các định dạng ngày giờ đều dùng được ngoại tuyến."
   },
   "th": {
     "barAria": "แถบบุ๊กมาร์ก Tuck",
@@ -3446,6 +3494,9 @@ export const MESSAGES = {
     "optHotspotLabel": "ความกว้างขอบ",
     "optHotspotDesc": "พื้นที่ตอบสนอง",
     "optCardNewtab": "แท็บใหม่",
+    "optManualHomeTitle": "หน้าแรก Tuck",
+    "optManualHomeDesc": "เปิดหน้าแรก Tuck ในแท็บแยก โดยยังคงใช้หน้าแท็บใหม่เริ่มต้นของเบราว์เซอร์ได้ตามปกติ",
+    "optOpenHome": "เปิดหน้าแรก Tuck",
     "optEnableNewtabLabel": "ใช้หน้าแรก Tuck",
     "optEnableNewtabDesc": "ไม่มีแถบขาวด้านล่าง",
     "optCardAppearance": "รูปลักษณ์และภาษา",
@@ -3485,7 +3536,7 @@ export const MESSAGES = {
     "optPrivacy2": "แยกข้อมูลปลอดภัย: content.js ไม่อ่านหน้าเว็บ คุกกี้ หรือบุ๊กมาร์ก UI ทำงานใน iframe แยกด้วย use_dynamic_url: true",
     "optPrivacy3": "เก็บในเครื่องเท่านั้น: ไอคอนจาก _favicon พื้นหลังใน IndexedDB และตั้งค่าใน chrome.storage.local",
     "optPrivacy4": "ค้นหาและกันสคริปต์: chrome.search.query เรียกใช้เครื่องมือค้นหาหลัก และบล็อกการรัน javascript: โดยตรง",
-    "optPrivacy5": "หน้าแรกแบบไดนามิกและภาษาออฟไลน์: ไม่ใช้ chrome_url_overrides (คลิกขวาแถบขาวด้านล่างเพื่อซ่อน) 132 ภูมิภาคและ 19 ชุดภาษาออฟไลน์ 100%"
+    "optPrivacy5": "ตัวเลือก 132 ประเทศและภูมิภาค ภาษาอินเทอร์เฟซ 19 ภาษา และรูปแบบวันที่และเวลาทำงานแบบออฟไลน์"
   },
   "id": {
     "barAria": "Bilah Marka Tuck",
@@ -3651,6 +3702,9 @@ export const MESSAGES = {
     "optHotspotLabel": "Area tepi",
     "optHotspotDesc": "Lebar sensor.",
     "optCardNewtab": "Tab Baru",
+    "optManualHomeTitle": "Beranda Tuck",
+    "optManualHomeDesc": "Buka Beranda Tuck di tab terpisah dan tetap gunakan halaman tab baru bawaan browser.",
+    "optOpenHome": "Buka Beranda Tuck",
     "optEnableNewtabLabel": "Aktifkan Beranda Tuck",
     "optEnableNewtabDesc": "Tanpa bilah putih bawah.",
     "optCardAppearance": "Tampilan & Bahasa",
@@ -3690,7 +3744,7 @@ export const MESSAGES = {
     "optPrivacy2": "Isolasi data: content.js tidak membaca DOM, cookie, atau markah; UI berjalan di iframe terisolasi dengan use_dynamic_url: true.",
     "optPrivacy3": "Lokal sepenuhnya: ikon dari cache _favicon, wallpaper di IndexedDB, pengaturan di chrome.storage.local.",
     "optPrivacy4": "Pencarian & skrip aman: chrome.search.query memakai mesin pencari bawaan; eksekusi langsung javascript: diblokir.",
-    "optPrivacy5": "Beranda dinamis & bahasa offline: pengalihan bersyarat alih-alih chrome_url_overrides (klik kanan bilah putih bawah untuk sembunyikan). 132 wilayah dan 19 bahasa offline."
+    "optPrivacy5": "132 opsi negara dan wilayah, 19 bahasa antarmuka, serta format tanggal dan waktu berfungsi secara offline."
   },
   "hi": {
     "barAria": "Tuck बुकमार्क बार",
@@ -3856,6 +3910,9 @@ export const MESSAGES = {
     "optHotspotLabel": "किनारा क्षेत्र",
     "optHotspotDesc": "संवेदनशील चौड़ाई।",
     "optCardNewtab": "नया टैब",
+    "optManualHomeTitle": "Tuck होम",
+    "optManualHomeDesc": "Tuck होम को अलग टैब में खोलें और ब्राउज़र का डिफ़ॉल्ट नया टैब पेज बनाए रखें।",
+    "optOpenHome": "Tuck होम खोलें",
     "optEnableNewtabLabel": "Tuck होम चालू करें",
     "optEnableNewtabDesc": "बिना नीचे की सफ़ेद पट्टी।",
     "optCardAppearance": "रूप-रंग और भाषा",
@@ -3895,6 +3952,6 @@ export const MESSAGES = {
     "optPrivacy2": "डेटा अलगाव: content.js कभी DOM, कुकीज़ या बुकमार्क नहीं पढ़ता; UI use_dynamic_url: true वाले अलग iframe में चलता है।",
     "optPrivacy3": "स्थानीय संग्रहण: आइकन _favicon कैश से, वॉलपेपर IndexedDB में और सेटिंग्स chrome.storage.local में।",
     "optPrivacy4": "सुरक्षित खोज और स्क्रिप्ट रोक: chrome.search.query केवल डिफ़ॉल्ट खोज इंजन उपयोग करता है; javascript: बुकमार्कलेट अवरुद्ध हैं।",
-    "optPrivacy5": "डायनामिक होम और ऑफ़लाइन भाषाएँ: chrome_url_overrides के बिना (नीचे सफेद पट्टी दिखे तो राइट-क्लिक से छिपाएं)। 132 क्षेत्र और 19 भाषा पैक 100% ऑफ़लाइन।"
+    "optPrivacy5": "132 देश और क्षेत्र विकल्प, 19 इंटरफ़ेस भाषाएँ और तारीख व समय के फ़ॉर्मैट ऑफ़लाइन काम करते हैं।"
   }
 };

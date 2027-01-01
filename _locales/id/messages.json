@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Bilah Samping Bookmark"
+  },
+  "extDescription": {
+    "message": "Tempatkan bookmark di tepi browser dengan lebar yang dapat diatur, folder bertingkat, dan pratinjau pengaturan langsung."
+  },
+  "actionTitle": {
+    "message": "Buka panel samping Tuck"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Buka panel samping Tuck"
+  }
+}

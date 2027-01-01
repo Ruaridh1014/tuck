@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — 사이드 북마크 바"
+  },
+  "extDescription": {
+    "message": "브라우저 가장자리에 북마크를 배치하세요. 너비 조절, 계단식 폴더, 실시간 설정 미리보기를 지원합니다."
+  },
+  "actionTitle": {
+    "message": "Tuck 사이드 패널 열기"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Tuck 사이드 패널 열기"
+  }
+}

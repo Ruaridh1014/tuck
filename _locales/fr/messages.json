@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Barre latérale de favoris"
+  },
+  "extDescription": {
+    "message": "Vos favoris au bord du navigateur, avec largeur réglable, dossiers en cascade et aperçu des réglages en direct."
+  },
+  "actionTitle": {
+    "message": "Ouvrir le panneau latéral Tuck"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Ouvrir le panneau latéral Tuck"
+  }
+}

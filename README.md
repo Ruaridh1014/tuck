@@ -85,10 +85,12 @@ The [latest release](https://github.com/Ruaridh1014/tuck/releases/latest) includ
 ## Packaging for Chrome Web Store
 
 ```bash
-bash scripts/package.sh
+bash scripts/package.sh --chrome-web-store
 ```
 
-Generates `dist/tuck-v<version>.zip` with the extension files and MIT license. The ZIP excludes `.git/`, `docs/`, `scripts/`, `SPEC.md`, `AGENTS.md`, and `icons/icon-1024.png`.
+The Chrome Web Store package keeps the browser’s native New Tab page and opens Tuck Home from Settings. It includes the extension files, localized names and summaries, and the MIT license. The [store copy](store/listing.md) contains the detailed descriptions for the dashboard.
+
+Run `bash scripts/package.sh` to package the GitHub edition with its optional automatic New Tab routing.
 
 ## Permissions
 

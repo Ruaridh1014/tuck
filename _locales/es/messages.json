@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Barra lateral de marcadores"
+  },
+  "extDescription": {
+    "message": "Marcadores en el borde del navegador con ancho ajustable, carpetas en cascada y vista previa de los ajustes en directo."
+  },
+  "actionTitle": {
+    "message": "Abrir el panel lateral de Tuck"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Abrir el panel lateral de Tuck"
+  }
+}

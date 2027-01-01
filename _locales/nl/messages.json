@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Zijbalk voor bladwijzers"
+  },
+  "extDescription": {
+    "message": "Bladwijzers langs de browserrand met instelbare breedte, uitklappende mappen en een live voorbeeld in de instellingen."
+  },
+  "actionTitle": {
+    "message": "Tuck-zijpaneel openen"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Tuck-zijpaneel openen"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — बुकमार्क साइडबार"
+  },
+  "extDescription": {
+    "message": "बुकमार्क ब्राउज़र के किनारे रखें। चौड़ाई बदलें, फ़ोल्डर उपमेनू खोलें और सेटिंग का लाइव पूर्वावलोकन देखें।"
+  },
+  "actionTitle": {
+    "message": "Tuck साइड पैनल खोलें"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Tuck साइड पैनल खोलें"
+  }
+}

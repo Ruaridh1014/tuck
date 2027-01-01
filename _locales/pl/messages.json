@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Boczny pasek zakładek"
+  },
+  "extDescription": {
+    "message": "Zakładki przy krawędzi przeglądarki, z regulowaną szerokością, kaskadowymi folderami i podglądem ustawień na żywo."
+  },
+  "actionTitle": {
+    "message": "Otwórz panel boczny Tuck"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Otwórz panel boczny Tuck"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck 折簽 — 側邊書籤列"
+  },
+  "extDescription": {
+    "message": "將書籤移到瀏覽器側邊。支援拖曳調整寬度、階層式資料夾和設定即時預覽。"
+  },
+  "actionTitle": {
+    "message": "開啟 Tuck 側邊欄"
+  },
+  "cmdToggleSidePanel": {
+    "message": "開啟 Tuck 側邊欄"
+  }
+}

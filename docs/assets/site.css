@@ -80,10 +80,10 @@ nav a:hover, .quiet-link:hover { text-decoration: underline; }
 h1 {
   max-inline-size: 12ch;
   margin-block: 14px 20px;
-  font-size: clamp(3.25rem, 6vw, 6rem);
-  font-weight: 710;
-  line-height: .98;
-  letter-spacing: -.075em;
+  font-size: clamp(3rem, 5.65vw, 5.4rem);
+  font-weight: 660;
+  line-height: 1.02;
+  letter-spacing: -.04em;
   text-wrap: balance;
 }
 
@@ -120,7 +120,7 @@ h1 {
 figcaption { margin-block-start: 14px; color: var(--subtle); font-size: .88rem; }
 
 .features { border-block-start: 1px solid var(--line); padding-block: clamp(36px, 5.5vw, 72px); }
-h2 { font-size: clamp(2rem, 4vw, 3.15rem); line-height: 1.12; letter-spacing: -.055em; }
+h2 { font-size: clamp(2rem, 4vw, 3.15rem); line-height: 1.12; letter-spacing: -.035em; }
 h3 { font-size: 1.3rem; letter-spacing: -.028em; line-height: 1.25; }
 .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); margin-block-start: 22px; }
 .screenshot { border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
