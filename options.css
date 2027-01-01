@@ -1,0 +1,327 @@
+/* Tuck 折签 — Clean Native Settings Page */
+
+body.opt-body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: var(--tuck-font);
+  font-weight: 400;
+  letter-spacing: 0.008em;
+  -webkit-font-smoothing: antialiased;
+  background: var(--tuck-bg-solid);
+  color: var(--tuck-text);
+}
+
+body.opt-body .tuck-btn {
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  border-color: var(--tuck-control-border);
+}
+
+body.opt-body strong {
+  font-weight: 500;
+  color: var(--tuck-text);
+}
+
+.opt-main {
+  min-height: 100vh;
+  transition: padding-left 260ms cubic-bezier(0.16, 1, 0.3, 1),
+              padding-right 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Crisp boundary line strictly on Options page ONLY (other pages keep their native styling) */
+body.opt-body .tuck-root[data-side="left"] .tuck-rail {
+  border-right: 1px solid color-mix(in srgb, var(--tuck-text) 18%, transparent);
+  box-shadow: none;
+}
+
+body.opt-body .tuck-root[data-side="right"] .tuck-rail {
+  border-left: 1px solid color-mix(in srgb, var(--tuck-text) 18%, transparent);
+  box-shadow: none;
+}
+
+.opt-container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 36px 24px 64px;
+}
+
+.opt-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.opt-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.opt-preview-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--tuck-border);
+  background: var(--tuck-menu-bg);
+  font-size: 12px;
+  color: var(--tuck-text-muted);
+}
+
+.opt-preview-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--tuck-accent);
+  flex-shrink: 0;
+}
+
+.opt-hotspot-flash {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  background: color-mix(in srgb, var(--tuck-accent) 32%, transparent);
+  box-shadow: inset 0 0 0 1px var(--tuck-accent);
+  pointer-events: none;
+  z-index: 9800;
+}
+
+.opt-hotspot-flash[data-side="left"] { left: 0; }
+.opt-hotspot-flash[data-side="right"] { right: 0; }
+.opt-hotspot-flash[hidden] { display: none; }
+
+.opt-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.opt-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.opt-subtitle {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  color: var(--tuck-text-muted);
+}
+
+.opt-card {
+  background: var(--tuck-menu-bg);
+  border: 1px solid var(--tuck-border);
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+}
+
+.opt-card-title {
+  margin: 0 0 12px;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  color: var(--tuck-text);
+}
+
+.opt-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+  border-top: 1px solid var(--tuck-divider);
+}
+
+.opt-card-title + .opt-row {
+  border-top: none;
+  padding-top: 4px;
+}
+
+.opt-row:last-child {
+  padding-bottom: 2px;
+}
+
+.opt-label {
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  color: var(--tuck-text);
+}
+
+.opt-desc {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--tuck-text-muted);
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  max-width: 368px;
+}
+
+.opt-segmented {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 8px;
+  background: var(--tuck-hover);
+  flex-shrink: 0;
+}
+
+.opt-segmented button {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--tuck-text-muted);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+.opt-segmented button.is-selected {
+  background: var(--tuck-input-bg);
+  color: var(--tuck-text);
+  font-weight: 500;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.opt-range-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.opt-range-wrap input[type="range"] {
+  width: 128px;
+  accent-color: var(--tuck-accent);
+  cursor: pointer;
+}
+
+.opt-value {
+  width: 48px;
+  text-align: end;
+  font-size: 12.5px;
+  color: var(--tuck-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.opt-note {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.72;
+  letter-spacing: 0.01em;
+  color: var(--tuck-text-muted);
+}
+
+.opt-note:last-child {
+  margin-bottom: 0;
+}
+
+.opt-note code,
+.opt-list code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--tuck-hover);
+  color: var(--tuck-text);
+}
+
+.opt-list {
+  margin: 0;
+  padding-inline-start: 18px;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.72;
+  letter-spacing: 0.01em;
+  color: var(--tuck-text-muted);
+}
+
+.opt-list li {
+  margin-bottom: 8px;
+}
+
+.opt-list li:last-child {
+  margin-bottom: 0;
+}
+
+.opt-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.opt-status {
+  font-size: 12.5px;
+  color: var(--tuck-text-muted);
+}
+
+.opt-color-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.opt-lang-picker {
+  width: 276px;
+  flex-shrink: 0;
+}
+
+.opt-color-wrap input[type="color"] {
+  appearance: none;
+  width: 30px;
+  height: 26px;
+  padding: 2px;
+  border-radius: 6px;
+  border: 1px solid var(--tuck-border);
+  background: var(--tuck-input-bg);
+  cursor: pointer;
+}
+
+.opt-color-badge {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: var(--tuck-text-muted);
+  min-width: 56px;
+}
+
+.opt-mini-btn {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.opt-switch {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.opt-switch input[type="checkbox"] {
+  accent-color: var(--tuck-accent);
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}

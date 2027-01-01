@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Tuck — Edge Bookmarks Bar"
+  },
+  "extDescription": {
+    "message": "Native-style vertical bookmarks bar tucked at the edge of your browser. Fast, 100% offline, privacy-first, with smooth cascading folders."
+  },
+  "actionTitle": {
+    "message": "Tuck — Open Side Panel (Fallback)"
+  },
+  "cmdToggleSidePanel": {
+    "message": "Open Tuck bookmarks side panel (fallback for restricted pages)"
+  }
+}

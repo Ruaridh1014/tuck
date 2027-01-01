@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="ntpTitle">新标签页</title>
+  <link rel="stylesheet" href="shared/styles.css">
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body class="ntp-body">
+  <div class="ntp-bg" id="ntp-bg">
+    <img class="ntp-wallpaper-img" id="ntp-wallpaper-img" alt="">
+    <div class="ntp-scrim" id="ntp-scrim"></div>
+  </div>
+
+  <main class="ntp-canvas" id="ntp-canvas">
+    <header class="ntp-top-bar"></header>
+
+    <div class="ntp-clock-block" id="ntp-clock-block" data-pos="top-right" hidden aria-live="polite">
+      <div class="ntp-clock" id="ntp-clock"></div>
+      <div class="ntp-date" id="ntp-date"></div>
+    </div>
+
+    <section class="ntp-center" data-i18n-aria="ntpTitle" aria-label="新标签页">
+      <div class="ntp-logo-wrap" id="ntp-logo-wrap">
+        <img class="ntp-logo-img" id="ntp-logo-img" alt="" width="40" height="40">
+        <span class="ntp-logo-text">Tuck</span>
+      </div>
+
+      <form class="ntp-search-form" id="ntp-search-form" role="search">
+        <span class="ntp-search-icon" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none">
+            <circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M10.4 10.4L13.5 13.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <input
+          type="search"
+          id="ntp-search-input"
+          class="ntp-search-input"
+          placeholder="搜索网页或输入网址"
+          data-i18n-placeholder="ntpSearchPlaceholder"
+          data-i18n-aria="ntpSearchPlaceholder"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="搜索网页或输入网址"
+          autofocus
+        >
+        <button type="button" class="ntp-search-clear" id="ntp-search-clear" title="清除" aria-label="清除" data-i18n-title="ntpClearSearch" data-i18n-aria="ntpClearSearch" hidden>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </form>
+
+      <section class="ntp-shortcuts" id="ntp-shortcuts" data-i18n-aria="ntpSectionShortcuts" aria-label="快捷方式"></section>
+    </section>
+
+    <footer class="ntp-bottom-bar">
+      <button type="button" class="ntp-customize-btn" id="ntp-customize-btn" aria-expanded="false" aria-controls="ntp-drawer">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M11.4 2.6a1.4 1.4 0 0 1 2 2L5.5 12.5 2.5 13.5l1-3L11.4 2.6Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+        </svg>
+        <span data-i18n="ntpCustomize">自定义</span>
+      </button>
+    </footer>
+  </main>
+
+  <aside class="ntp-drawer" id="ntp-drawer" data-i18n-aria="ntpCustomizeTitle" aria-label="自定义主页" hidden>
+    <div class="ntp-drawer-header">
+      <h2 class="ntp-drawer-title" data-i18n="ntpCustomizeTitle">自定义主页</h2>
+      <button type="button" class="tuck-icon-btn" id="ntp-drawer-close" title="关闭" aria-label="关闭" data-i18n-title="ntpClose" data-i18n-aria="ntpClose">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="ntp-drawer-body">
+      <section class="ntp-panel-section">
+        <div class="ntp-panel-label" data-i18n="ntpSectionOverride">主页接管</div>
+        <label class="ntp-switch-row">
+          <span data-i18n="ntpUseTuckHome">使用 Tuck 主页</span>
+          <input type="checkbox" id="ntp-toggle-enable">
+        </label>
+        <p class="ntp-panel-hint" id="ntp-enable-hint" data-i18n="ntpOverrideHint">关闭后，新开标签页将直接恢复浏览器原生主页（无底部页脚白条）。</p>
+        <button type="button" class="tuck-btn ntp-full-btn" id="ntp-open-native" data-i18n="ntpOpenNative" hidden>打开浏览器默认新标签页</button>
+      </section>
+
+      <div class="ntp-panel-divider"></div>
+
+      <section class="ntp-panel-section">
+        <div class="ntp-panel-label" data-i18n="ntpSectionAppearance">外观与背景</div>
+        <div class="ntp-segmented" id="ntp-theme-group" role="radiogroup" data-i18n-aria="ntpSectionAppearance" aria-label="主题模式">
+          <button type="button" data-theme-val="system" data-i18n="ntpThemeSystem">跟随系统</button>
+          <button type="button" data-theme-val="light" data-i18n="ntpThemeLight">浅色</button>
+          <button type="button" data-theme-val="dark" data-i18n="ntpThemeDark">深色</button>
+        </div>
+
+        <button type="button" class="ntp-default-bg-btn" id="ntp-wp-default-btn" data-wp="default">
+          <span class="ntp-default-bg-dot" aria-hidden="true"></span>
+          <span data-i18n="ntpDefaultBg">跟随浏览器默认</span>
+        </button>
+
+        <div class="ntp-swatches" id="ntp-swatches" role="radiogroup" data-i18n-aria="ntpSectionAppearance" aria-label="Appearance presets">
+          <button type="button" class="ntp-swatch swatch-sage" data-wp="sage" data-i18n-title="ntpPresetSage" title="Sage"></button>
+          <button type="button" class="ntp-swatch swatch-sand" data-wp="sand" data-i18n-title="ntpPresetSand" title="Sand"></button>
+          <button type="button" class="ntp-swatch swatch-sky" data-wp="sky" data-i18n-title="ntpPresetSky" title="Sky"></button>
+          <button type="button" class="ntp-swatch swatch-slate-dusk" data-wp="slate-dusk" data-i18n-title="ntpPresetSlateDusk" title="Slate dusk"></button>
+          <button type="button" class="ntp-swatch swatch-warm-dusk" data-wp="warm-dusk" data-i18n-title="ntpPresetWarmDusk" title="Warm dusk"></button>
+          <button type="button" class="ntp-swatch swatch-obsidian" data-wp="obsidian" data-i18n-title="ntpPresetObsidian" title="Obsidian"></button>
+        </div>
+
+        <div class="ntp-upload-row">
+          <label class="tuck-btn ntp-upload-btn" for="ntp-file-input" data-i18n="ntpUploadWallpaper">上传本地壁纸</label>
+          <input id="ntp-file-input" type="file" accept="image/*" hidden>
+          <button type="button" class="tuck-btn" id="ntp-clear-wp" data-i18n="ntpClearWallpaper" hidden>清除壁纸</button>
+        </div>
+
+        <div class="ntp-sub-label" data-i18n="optLanguageLabel">语言 / Language</div>
+        <div class="ntp-lang-picker" id="ntp-language-picker"></div>
+      </section>
+
+      <div class="ntp-panel-divider"></div>
+
+      <section class="ntp-panel-section">
+        <div class="ntp-panel-label" data-i18n="ntpSectionShortcuts">快捷方式</div>
+        <div class="ntp-radio-cards" id="ntp-shortcut-mode">
+          <button type="button" class="ntp-radio-card" data-mode="custom">
+            <span class="ntp-radio-title" data-i18n="ntpModeCustom">我的快捷方式</span>
+            <span class="ntp-radio-desc" data-i18n="ntpModeCustomDesc">由你自行添加、修改与排序</span>
+          </button>
+          <button type="button" class="ntp-radio-card" data-mode="top-sites">
+            <span class="ntp-radio-title" data-i18n="ntpModeTopSites">常用网站</span>
+            <span class="ntp-radio-desc" data-i18n="ntpModeTopSitesDesc">基于本地浏览记录自动推荐</span>
+          </button>
+        </div>
+        <label class="ntp-switch-row ntp-mt">
+          <span data-i18n="ntpShowShortcuts">显示快捷方式</span>
+          <input type="checkbox" id="ntp-toggle-shortcuts">
+        </label>
+        <button type="button" class="tuck-btn ntp-full-btn ntp-mt-sm" id="ntp-restore-sites" data-i18n="ntpRestoreTopSites" hidden>恢复已移除的常用网站</button>
+      </section>
+
+      <div class="ntp-panel-divider"></div>
+
+      <section class="ntp-panel-section">
+        <div class="ntp-panel-label" data-i18n="ntpSectionClock">时钟与日期</div>
+        <label class="ntp-switch-row">
+          <span data-i18n="ntpShowClock">显示时钟</span>
+          <input type="checkbox" id="ntp-toggle-clock">
+        </label>
+        <label class="ntp-switch-row">
+          <span data-i18n="ntpShowDate">显示日期</span>
+          <input type="checkbox" id="ntp-toggle-date">
+        </label>
+
+        <div class="ntp-clock-controls" id="ntp-clock-controls">
+          <div class="ntp-sub-label" data-i18n="ntpSize">大小</div>
+          <div class="ntp-range-row">
+            <input type="range" id="ntp-clock-size" min="24" max="96" step="2" data-i18n-aria="ntpSize" aria-label="大小">
+            <span class="ntp-range-val" id="ntp-clock-size-val">48px</span>
+          </div>
+
+          <div class="ntp-sub-label" data-i18n="ntpPosition">位置</div>
+          <div class="ntp-pos-grid" id="ntp-clock-pos" role="radiogroup" data-i18n-aria="ntpPosition" aria-label="位置">
+            <button type="button" data-pos-val="top-left" data-i18n="ntpPosTL">左上</button>
+            <button type="button" data-pos-val="top-center" data-i18n="ntpPosTC">顶中</button>
+            <button type="button" data-pos-val="top-right" data-i18n="ntpPosTR">右上</button>
+            <button type="button" data-pos-val="bottom-left" data-i18n="ntpPosBL">左下</button>
+            <button type="button" data-pos-val="bottom-center" data-i18n="ntpPosBC">底中</button>
+            <button type="button" data-pos-val="bottom-right" data-i18n="ntpPosBR">右下</button>
+          </div>
+
+          <div class="ntp-sub-label" data-i18n="ntpColor">颜色</div>
+          <div class="ntp-color-row">
+            <input type="color" id="ntp-clock-color" value="#ffffff" data-i18n-aria="ntpColor" aria-label="颜色">
+            <span class="ntp-color-label" id="ntp-clock-color-label">自动</span>
+            <button type="button" class="tuck-btn ntp-mini-btn" id="ntp-clock-color-reset" data-i18n="ntpAuto" hidden>自动</button>
+          </div>
+
+          <div class="ntp-sub-label" data-i18n="ntpTimeFormat">时钟格式</div>
+          <select class="ntp-select" id="ntp-time-format" data-i18n-aria="ntpTimeFormat" aria-label="时钟格式">
+            <option value="24h">24h · 14:05</option>
+            <option value="24h-sec">24h · 14:05:32</option>
+            <option value="12h">12h · 2:05</option>
+            <option value="12h-ampm">12h · 2:05 PM</option>
+            <option value="12h-sec-ampm">12h · 2:05:32 PM</option>
+            <option value="12h-zh" data-i18n="ntpTimeFmtZh">中文上午/下午 · 下午2:05</option>
+          </select>
+
+          <div class="ntp-sub-label" data-i18n="ntpDateFormat">日期格式（全球）</div>
+          <select class="ntp-select" id="ntp-date-format" data-i18n-aria="ntpDateFormat" aria-label="日期格式">
+            <option value="auto-locale" data-i18n="ntpDateFormatAuto">跟随界面语言</option>
+            <option value="zh-CN-short">中文简短（1月1日 周五）</option>
+            <option value="zh-CN-long">中文完整（2027年1月1日星期五）</option>
+            <option value="iso">ISO（2027-01-01）</option>
+            <option value="mdy-slash">MM/DD/YYYY（01/01/2027）</option>
+            <option value="dmy-slash">DD/MM/YYYY（01/01/2027）</option>
+            <option value="dmy-dot">DD.MM.YYYY（01.01.2027）</option>
+            <option value="en-short">English short（Fri, Jan 1）</option>
+            <option value="en-US">English US（Friday, January 1, 2027）</option>
+            <option value="en-GB">English UK（Friday, 1 January 2027）</option>
+            <option value="ja-JP">日本語（2027年1月1日(金)）</option>
+            <option value="ko-KR">한국어（2027년 1월 1일 금요일）</option>
+            <option value="de-DE">Deutsch（Freitag, 1. Januar 2027）</option>
+            <option value="fr-FR">Français（vendredi 1 janvier 2027）</option>
+            <option value="es-ES">Español（viernes, 1 de enero de 2027）</option>
+            <option value="ru-RU">Русский（пятница, 1 января 2027 г.）</option>
+            <option value="ar-SA">العربية（الجمعة، 1 يناير 2027）</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="ntp-panel-divider"></div>
+
+      <section class="ntp-panel-section">
+        <div class="ntp-panel-label" data-i18n="ntpSectionElements">页面元素</div>
+        <label class="ntp-switch-row">
+          <span data-i18n="ntpShowSearch">显示搜索框</span>
+          <input type="checkbox" id="ntp-toggle-search">
+        </label>
+        <label class="ntp-switch-row">
+          <span data-i18n="ntpShowLogo">显示 Tuck 标识</span>
+          <input type="checkbox" id="ntp-toggle-logo">
+        </label>
+      </section>
+
+      <div class="ntp-panel-divider"></div>
+      <button type="button" class="tuck-btn ntp-full-btn" id="ntp-open-settings" data-i18n="ntpSidebarSettings">Tuck 侧边栏设置</button>
+    </div>
+  </aside>
+
+  <div class="ntp-onboarding" id="ntp-onboarding" role="note" hidden>
+    <span class="ntp-onboarding-text" data-i18n="ntpTipText">如底部出现浏览器页脚白条，右键该白条即可隐藏；想恢复浏览器默认主页，可点右下角「自定义 → 关闭“使用 Tuck 主页”」。</span>
+    <div class="ntp-onboarding-actions">
+      <button type="button" class="ntp-onboarding-link" id="ntp-onboarding-open" data-i18n="ntpTipGoSettings">去设置</button>
+      <button type="button" class="ntp-onboarding-btn" id="ntp-onboarding-dismiss" data-i18n="ntpTipGotIt">知道了</button>
+    </div>
+  </div>
+
+  <div class="ntp-toast" id="ntp-toast" role="status" hidden>
+    <span id="ntp-toast-text"></span>
+    <button type="button" class="ntp-toast-action" id="ntp-toast-undo" data-i18n="ntpUndo" hidden>撤销</button>
+  </div>
+
+  <script type="module" src="newtab.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Tuck 折签 — 设置</title>
+  <link rel="stylesheet" href="shared/styles.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body class="opt-body">
+  <div class="opt-hotspot-flash" id="opt-hotspot-flash" hidden aria-hidden="true"></div>
+  <main class="opt-main" id="opt-main">
+  <div class="opt-container">
+    <header class="opt-header">
+      <div class="opt-header-left">
+        <img class="opt-logo" src="icons/icon-128.png" alt="Tuck">
+        <div>
+          <h1 class="opt-title" data-i18n="optTitle">Tuck 折签</h1>
+          <p class="opt-subtitle" data-i18n="optSubtitle">原生质感侧边书签栏 · 100% 离线本地运行</p>
+        </div>
+      </div>
+      <div class="opt-preview-bar">
+        <span class="opt-preview-dot" aria-hidden="true"></span>
+        <span class="opt-preview-label" id="opt-preview-label" data-i18n="optPreviewLive">侧边实时预览中</span>
+        <button type="button" class="tuck-btn opt-mini-btn" id="opt-preview-toggle" data-i18n="optPreviewHide">收起试滑出</button>
+      </div>
+    </header>
+
+    <section class="opt-card">
+      <h2 class="opt-card-title" data-i18n="optCardBehavior">侧边栏行为</h2>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optSideLabel">停靠位置</div>
+          <div class="opt-desc" data-i18n="optSideDesc">选择书签栏出现在窗口左侧或右侧，二/三级菜单会自动朝屏幕内侧展开。</div>
+        </div>
+        <div class="opt-segmented" data-setting="side">
+          <button type="button" data-value="left" data-i18n="optLeft">左侧</button>
+          <button type="button" data-value="right" data-i18n="optRight">右侧</button>
+        </div>
+      </div>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optDisplayModeLabel">显示模式</div>
+          <div class="opt-desc" data-i18n="optDisplayModeDesc">贴边隐藏（鼠标靠边滑出）或始终固定显示一条极细侧栏。</div>
+        </div>
+        <div class="opt-segmented" data-setting="displayMode">
+          <button type="button" data-value="auto-hide" data-i18n="optAutoHide">贴边隐藏</button>
+          <button type="button" data-value="pinned" data-i18n="optPinned">常驻细栏</button>
+        </div>
+      </div>
+
+      <div class="opt-row" id="row-pinned-style">
+        <div>
+          <div class="opt-label" data-i18n="optPinnedStyleLabel">常驻细栏样式</div>
+          <div class="opt-desc" data-i18n="optPinnedStyleDesc">仅看图标更省空间（46px），图标 + 标题更直观。</div>
+        </div>
+        <div class="opt-segmented" data-setting="pinnedStyle">
+          <button type="button" data-value="icon" data-i18n="optIconOnly">仅图标</button>
+          <button type="button" data-value="icon-text" data-i18n="optIconText">图标 + 标题</button>
+        </div>
+      </div>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optWidthLabel">展开宽度</div>
+          <div class="opt-desc" data-i18n="optWidthDesc">自动隐藏滑出抽屉或「图标 + 标题」常驻栏的总宽度（也可直接拖动侧栏内侧边缘调整，双击恢复默认 216px）。</div>
+        </div>
+        <div class="opt-range-wrap">
+          <input type="range" id="opt-width" min="160" max="480" step="4">
+          <span class="opt-value" id="opt-width-val">216px</span>
+        </div>
+      </div>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optDelayLabel">边缘触发延迟</div>
+          <div class="opt-desc" data-i18n="optDelayDesc">鼠标贴边后等待一小段时间再滑出，减少点击页面边缘控件时的误触。</div>
+        </div>
+        <div class="opt-range-wrap">
+          <input type="range" id="opt-delay" min="0" max="400" step="10">
+          <span class="opt-value" id="opt-delay-val">90ms</span>
+        </div>
+      </div>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optHotspotLabel">边缘热区宽度</div>
+          <div class="opt-desc" data-i18n="optHotspotDesc">贴边隐藏状态下响应鼠标滑入的透明热区宽度。</div>
+        </div>
+        <div class="opt-range-wrap">
+          <input type="range" id="opt-hotspot" min="3" max="16" step="1">
+          <span class="opt-value" id="opt-hotspot-val">6px</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="opt-card">
+      <h2 class="opt-card-title" data-i18n="optCardNewtab">新标签页（主页）</h2>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optEnableNewtabLabel">启用 Tuck 主页</div>
+          <div class="opt-desc" data-i18n="optEnableNewtabDesc">开启后，新开标签页会显示 Chrome 同款极简主页（含默认搜索引擎搜索框、常用网站/自定义快捷方式与原生侧栏），且无底部页脚白条。关闭后立即恢复浏览器原生主页。</div>
+        </div>
+        <label class="opt-switch">
+          <input type="checkbox" id="opt-enable-newtab" data-i18n-aria="optEnableNewtabLabel" aria-label="启用 Tuck 主页">
+        </label>
+      </div>
+    </section>
+
+    <section class="opt-card">
+      <h2 class="opt-card-title" data-i18n="optCardAppearance">外观与语言</h2>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optLanguageLabel">语言 / Language</div>
+          <div class="opt-desc" data-i18n="optLanguageDesc">默认跟随浏览器首选语言列表自动匹配；地区选项统一标注所属国家。</div>
+        </div>
+        <div class="opt-lang-picker" id="opt-language-picker"></div>
+      </div>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optThemeLabel">主题配色</div>
+          <div class="opt-desc" data-i18n="optThemeDesc">默认跟随系统浅色/深色与浏览器原生背景色（Canvas），不写死底色。</div>
+        </div>
+        <div class="opt-segmented" data-setting="theme">
+          <button type="button" data-value="system" data-i18n="ntpThemeSystem">跟随系统</button>
+          <button type="button" data-value="light" data-i18n="ntpThemeLight">浅色</button>
+          <button type="button" data-value="dark" data-i18n="ntpThemeDark">深色</button>
+        </div>
+      </div>
+
+      <div class="opt-row">
+        <div>
+          <div class="opt-label" data-i18n="optCustomBgLabel">自定义侧栏背景色</div>
+          <div class="opt-desc" data-i18n="optCustomBgDesc">因 Chromium 不向扩展开放第三方主题色接口，若你更换了自定义浏览器主题，可在此手动吸色对齐。</div>
+        </div>
+        <div class="opt-color-wrap">
+          <input type="color" id="opt-custom-bg" value="#ffffff" data-i18n-aria="optCustomBgLabel" aria-label="自定义侧栏背景色">
+          <span class="opt-color-badge" id="opt-custom-bg-label">自动</span>
+          <button type="button" class="tuck-btn opt-mini-btn" id="opt-custom-bg-reset" data-i18n="optResetAuto" hidden>恢复自动</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="opt-card">
+      <h2 class="opt-card-title" data-i18n="optCardShortcuts">快捷键与操作提示</h2>
+      <p class="opt-note" data-i18n="optShortcutsNote1">普通网页与 Tuck 主页均支持贴边滑出浮层。在 brave://settings、扩展管理页、应用商店等受限页面中，可点击工具栏 Tuck 图标或按 Alt + Shift + B（可在 brave://extensions/shortcuts 自定义）呼出浏览器原生侧栏兜底。</p>
+      <p class="opt-note" data-i18n="optShortcutsNote2">拖动侧栏内侧边缘即可实时调整总宽度（160–480px），双击边缘恢复默认 216px。贴边隐藏模式下点击左右切换，侧栏会在另一侧停留 2 秒供移入，未移入则自动收起。</p>
+      <p class="opt-note" data-i18n="optShortcutsNote3">小提示：按 Cmd + Shift + B（Windows / Linux 为 Ctrl + Shift + B）可关闭浏览器顶部原生书签栏，避免重复占用空间。</p>
+    </section>
+
+    <section class="opt-card">
+      <h2 class="opt-card-title" data-i18n="optCardPrivacy">隐私与安全承诺</h2>
+      <ul class="opt-list">
+        <li data-i18n="optPrivacy1">零外部网络请求：Manifest CSP 硬性启用 connect-src none，引擎层面阻断一切对外联网；无统计埋点、远程字体或 CDN。</li>
+        <li data-i18n="optPrivacy2">数据与宿主页隔离：content.js 仅挂载边缘触发条，绝不读取网页正文、Cookie 或书签数据；书签与图标运行在独立扩展 iframe 中，并启用 use_dynamic_url: true 防指纹探测。</li>
+        <li data-i18n="optPrivacy3">本地缓存与存储：网站图标仅走 Chromium 内置 _favicon 本地缓存；自定义壁纸保存在本地 IndexedDB，设置与快捷方式保存在 chrome.storage.local。</li>
+        <li data-i18n="optPrivacy4">安全搜索与脚本拦截：主页搜索框仅通过官方 chrome.search.query 调用浏览器默认搜索引擎；拦截 javascript: 脚本书签直接执行，仅允许右键复制网址。</li>
+        <li data-i18n="optPrivacy5">动态主页与纯离线多语言：主页采用动态跳转而非 chrome_url_overrides，可随时一键恢复原生主页（如底部出现浏览器页脚白条，右键该白条即可隐藏）；132 个国家/地区选项、19 套语言包与全球日期/时钟格式均 100% 离线内置。</li>
+      </ul>
+    </section>
+
+    <footer class="opt-footer">
+      <button type="button" class="tuck-btn" id="opt-reset" data-i18n="optResetDefaults">恢复默认设置</button>
+      <span class="opt-status" id="opt-status"></span>
+    </footer>
+  </div>
+  </main>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>
