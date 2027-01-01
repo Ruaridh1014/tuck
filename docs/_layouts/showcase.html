@@ -20,10 +20,12 @@
   <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
   {% for entry in site.data.showcase -%}
     {%- assign target = entry[0] -%}
-    {%- assign target_url = target | prepend: '/' | append: '/' -%}
-    {%- if target == 'en' -%}{%- assign target_url = '/' -%}{%- endif %}
+    {%- assign target_url = target | prepend: '/' | append: '/' %}
   <link rel="alternate" hreflang="{{ target }}" href="{{ target_url | absolute_url }}">
   {% endfor -%}
+  {% if page.browser_language %}
+  <script src="{{ '/assets/language.js' | relative_url }}"></script>
+  {% endif -%}
   <link rel="icon" href="{{ icon_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
@@ -40,8 +42,7 @@
         <ul aria-label="{{ copy.language | escape }}">
         {% for entry in site.data.showcase -%}
           {%- assign target = entry[0] -%}
-          {%- assign target_url = target | prepend: '/' | append: '/' -%}
-          {%- if target == 'en' -%}{%- assign target_url = '/' -%}{%- endif %}
+          {%- assign target_url = target | prepend: '/' | append: '/' %}
           <li><a href="{{ target_url | relative_url }}" lang="{{ target }}" hreflang="{{ target }}"{% if target == language %} aria-current="page"{% endif %}><bdi>{{ entry[1].label | escape }}</bdi></a></li>
         {% endfor -%}
         </ul>
