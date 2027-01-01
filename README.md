@@ -28,7 +28,7 @@
 
 ---
 
-**[Download the signed CRX](https://github.com/Ruaridh1014/tuck/releases/latest)**
+**[Visit the Tuck website](https://ruaridh1014.github.io/tuck/)** · **[Download the signed CRX](https://github.com/Ruaridh1014/tuck/releases/latest)**
 
 ## Screenshots
 

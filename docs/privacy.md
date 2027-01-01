@@ -1,22 +1,22 @@
+---
+layout: policy
+permalink: /privacy/
+---
 # Tuck — Privacy Policy / 隐私政策
 
 Effective Date / 生效日期: 2027-01-01
 
 ## English
 
-**Tuck — Edge Bookmarks Bar does not collect, store, transmit, or sell any personal or browsing data to any external server.**
+**Tuck handles your data locally in the browser. The extension does not send your bookmarks, browsing data, preferences, shortcuts, or wallpapers to the developer. It does not sell data or use analytics or advertising.**
 
-Everything runs 100% locally and offline in your browser:
+- Tuck reads and edits browser bookmarks to show and manage your sidebar. It uses the current tab’s address and title when you bookmark that tab, and reads the browser’s list of most-visited sites when you show those shortcuts in Tuck Home.
+- On regular websites, the content script mounts an edge trigger and an isolated extension frame. The script does not read page content, forms, or cookies. Site icons come from the browser’s local favicon cache.
+- Preferences and custom shortcuts are saved in local extension storage. Wallpaper files are saved in browser-local IndexedDB. You can remove shortcuts or wallpaper from Tuck Home, reset preferences in Settings, or uninstall Tuck to clear its local extension storage. Bookmarks remain in the browser’s bookmark manager.
+- Opening a bookmark or shortcut navigates to its site. When you submit a search in Tuck Home, the browser sends the query to the default search engine you configured. Tuck has no background network requests and does not relay that search through its own server.
+- Tuck’s use of information received from Chrome APIs adheres to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/limited-use), including its Limited Use requirements.
 
-1. **Zero network requests**: `manifest.json` enforces `connect-src 'none'` in its Content Security Policy, blocking all outbound network traffic at the browser engine level.
-2. **No analytics or telemetry**: No tracking SDKs, ads, remote fonts, CDNs, or third-party scripts.
-3. **Host page & bookmark isolation**:
-   - `content.js` only mounts a closed Shadow DOM edge trigger strip and an isolated extension-origin `iframe` (`use_dynamic_url: true`). It never reads host page DOM, forms, cookies, or browsing history.
-   - Bookmarks are accessed solely inside the extension context via `chrome.bookmarks` to render your sidebar.
-4. **Local favicons**: Site icons come exclusively from Chromium's built-in `/_favicon/` local cache and are never exposed to host pages or fetched from third-party icon servers.
-5. **Local settings & wallpapers**: Preferences and custom shortcuts live only in `chrome.storage.local`; uploaded wallpapers live only in local `IndexedDB`.
-6. **Search & New Tab**: The Home search box delegates solely to your browser's configured default search engine via `chrome.search.query`. New Tab override uses conditional tab redirection (easily disabled to restore your default New Tab page).
-7. **Open-source auditability**: All source files are plain, readable HTML / CSS / JavaScript with no bundling or obfuscation.
+For privacy questions, use the [project support page](https://github.com/Ruaridh1014/tuck/issues). The showcase site is hosted by GitHub Pages and is subject to [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ### Permissions
 
@@ -28,21 +28,19 @@ Everything runs 100% locally and offline in your browser:
 | `storage` | Persist preferences and custom shortcuts in `chrome.storage.local` |
 | `sidePanel` | Native Side Panel fallback on restricted browser pages |
 | `topSites` | Display local most-visited shortcuts on the New Tab page |
-| `tabs` | Open bookmarks, conditionally redirect new tabs, and bookmark the active page |
+| `tabs` | Bookmark the active page and navigate between bookmarks. The GitHub edition also uses this permission for its optional new-tab redirect. |
 | `http://*/*`, `https://*/*` | Mount the minimal edge trigger and isolated `iframe` sidebar |
 
 ---
 
 ## 简体中文
 
-**Tuck 折签（Tuck — Edge Bookmarks Bar）不收集、不存储、不传输任何个人数据或浏览数据到任何外部服务器。**
+**Tuck 折签只在浏览器本地处理数据。扩展不会向开发者发送书签、浏览数据、偏好、快捷方式或壁纸，也不出售数据或使用统计和广告。**
 
-所有功能 100% 在您的浏览器本地离线运行：
+- Tuck 读取和编辑浏览器书签，用于显示及管理侧边栏。收藏当前页面时会读取该标签页的地址和标题。显示「常用网站」快捷方式时，Tuck 读取浏览器提供的常访问网站列表。
+- 在普通网页上，内容脚本只挂载边缘触发区和隔离的扩展框架，不读取网页正文、表单或 Cookie。图标从浏览器本地缓存加载。
+- 偏好和自定义快捷方式保存在扩展的本地存储，壁纸保存在浏览器本地 IndexedDB。可在 Tuck 主页移除快捷方式或壁纸，在设置中重置偏好，或卸载 Tuck 清除扩展的本地存储。书签保留在浏览器书签管理器中。
+- 打开书签或快捷方式时，浏览器会访问对应网站。通过 Tuck 主页提交搜索时，浏览器会将查询交给您设置的默认搜索引擎。Tuck 无后台网络请求，也不通过自己的服务器中转搜索。
+- Tuck 使用 Chrome API 提供的信息时遵守 [Chrome 网上应用店用户数据政策](https://developer.chrome.com/docs/webstore/program-policies/limited-use)，包括有限使用要求。
 
-1. **零网络请求**：`manifest.json` 强制启用 `connect-src 'none'`，从浏览器引擎层面阻断一切对外联网。
-2. **无分析与埋点**：不包含任何统计 SDK、广告、远程字体、CDN 或第三方脚本。
-3. **数据与宿主页隔离**：`content.js` 仅挂载关闭式 Shadow DOM 边缘热区与隔离扩展源 `iframe`（启用 `use_dynamic_url: true`），绝不读取网页正文、表单、Cookie 或浏览历史。
-4. **本地图标缓存**：网站图标仅来自 Chromium 内置 `/_favicon/` 本地缓存，不向第三方服务器发请求且不暴露给宿主页。
-5. **本地设置与壁纸**：偏好与快捷方式仅保存于本机 `chrome.storage.local`；自定义壁纸仅保存于本机 `IndexedDB`。
-6. **搜索与动态主页**：主页搜索框仅通过官方 `chrome.search.query` 调用默认搜索引擎；新标签页采用可开关的条件跳转。
-7. **源码可审计**：全部为原生可读 HTML / CSS / JavaScript，零打包混淆。
+有关隐私的问题可通过[项目支持页面](https://github.com/Ruaridh1014/tuck/issues)联系。展示站托管在 GitHub Pages，适用 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。
