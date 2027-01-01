@@ -69,7 +69,9 @@
 
 ## 本地安装
 
-1. 从 [GitHub 最新发行版](https://github.com/Ruaridh1014/tuck/releases/latest) 下载并解压扩展 ZIP，也可以克隆本仓库：
+[GitHub 最新发行版](https://github.com/Ruaridh1014/tuck/releases/latest)提供已签名的 `.crx`，适用于允许安装本地 CRX 的浏览器。macOS 或 Windows 上的 Chrome 用户可按下方步骤加载源码。
+
+1. 克隆本仓库：
    ```bash
    git clone https://github.com/Ruaridh1014/tuck.git
    ```

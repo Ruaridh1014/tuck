@@ -50,9 +50,11 @@ Las capturas muestran la interfaz en inglés.
   <img src="icon-preview-sheet.png" width="520" alt="Vista previa del icono de Tuck">
 </p>
 
-## Instalación (Modo desarrollador)
+## Instalación
 
-1. Descarga y descomprime el ZIP de la extensión desde la [versión más reciente en GitHub](https://github.com/Ruaridh1014/tuck/releases/latest) o ejecuta `git clone https://github.com/Ruaridh1014/tuck.git`.
+La [versión más reciente en GitHub](https://github.com/Ruaridh1014/tuck/releases/latest) incluye un archivo `.crx` firmado para navegadores que admiten la instalación local de CRX. En Chrome para macOS o Windows, carga el código fuente con los pasos siguientes.
+
+1. Ejecuta `git clone https://github.com/Ruaridh1014/tuck.git`.
 2. Abre `chrome://extensions` (o `brave://extensions`) y activa el **Modo de desarrollador**.
 3. Haz clic en **Cargar descomprimida** y elige la carpeta que contiene `manifest.json`.
 4. *(Opcional)* Pulsa **`Cmd + Shift + B`** (`Ctrl + Shift + B` en Windows/Linux) para ocultar la barra superior del navegador.

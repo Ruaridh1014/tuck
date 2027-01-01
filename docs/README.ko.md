@@ -50,9 +50,11 @@
   <img src="icon-preview-sheet.png" width="520" alt="Tuck icon preview">
 </p>
 
-## 설치 방법 (개발자 모드)
+## 설치 방법
 
-1. [GitHub 최신 릴리스](https://github.com/Ruaridh1014/tuck/releases/latest)에서 확장 프로그램 ZIP을 다운로드해 압축을 풀거나 `git clone https://github.com/Ruaridh1014/tuck.git`을 실행합니다.
+[GitHub 최신 릴리스](https://github.com/Ruaridh1014/tuck/releases/latest)는 로컬 CRX 설치를 허용하는 브라우저용 서명된 `.crx`를 제공합니다. macOS 또는 Windows의 Chrome에서는 아래 단계에 따라 소스를 로드하세요.
+
+1. `git clone https://github.com/Ruaridh1014/tuck.git`을 실행합니다.
 2. `chrome://extensions` (또는 `brave://extensions`) 에서 **개발자 모드** 활성화.
 3. **압축해제된 확장 프로그램을 로드합니다** 클릭 후 `manifest.json`이 있는 폴더 선택.
 4. *(선택)* **`Cmd + Shift + B`** (Windows/Linux: `Ctrl + Shift + B`) 로 상단 기본 북마크 바를 숨길 수 있습니다.

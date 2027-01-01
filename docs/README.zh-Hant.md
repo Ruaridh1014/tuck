@@ -52,7 +52,9 @@
 
 ## 本機安裝
 
-1. 從 [GitHub 最新發行版](https://github.com/Ruaridh1014/tuck/releases/latest) 下載並解壓縮擴充功能 ZIP，或執行 `git clone https://github.com/Ruaridh1014/tuck.git`。
+[GitHub 最新發行版](https://github.com/Ruaridh1014/tuck/releases/latest)提供已簽署的 `.crx`，適用於允許安裝本機 CRX 的瀏覽器。macOS 或 Windows 上的 Chrome 使用者可依下列步驟載入原始碼。
+
+1. 執行 `git clone https://github.com/Ruaridh1014/tuck.git`。
 2. 開啟 `chrome://extensions`（或 `brave://extensions` / `edge://extensions`）。
 3. 啟用右上角 **開發者模式**，點擊 **載入未封裝項目** 並選擇 包含 `manifest.json` 的資料夾。
 4. *（選用）* 按 **`Cmd + Shift + B`**（Windows/Linux 為 `Ctrl + Shift + B`）隱藏瀏覽器頂部書籤列。

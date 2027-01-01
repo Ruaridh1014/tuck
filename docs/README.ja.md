@@ -50,9 +50,11 @@
   <img src="icon-preview-sheet.png" width="520" alt="Tuck icon preview">
 </p>
 
-## インストール（開発者モード）
+## インストール
 
-1. [GitHub の最新リリース](https://github.com/Ruaridh1014/tuck/releases/latest)から拡張機能の ZIP をダウンロードして展開するか、`git clone https://github.com/Ruaridh1014/tuck.git` を実行します。
+[GitHub の最新リリース](https://github.com/Ruaridh1014/tuck/releases/latest)には、ローカルの CRX をインストールできるブラウザ向けの署名済み `.crx` が含まれています。macOS または Windows の Chrome では、以下の手順でソースを読み込んでください。
+
+1. `git clone https://github.com/Ruaridh1014/tuck.git` を実行します。
 2. `chrome://extensions`（または `brave://extensions`）を開き、**デベロッパーモード** を有効化。
 3. **パッケージ化されていない拡張機能を読み込む** から `manifest.json` が入っているフォルダを選択。
 4. *（任意）* **`Cmd + Shift + B`**（Windows/Linux は `Ctrl + Shift + B`）で上部の標準ブックマークバーを非表示にできます。

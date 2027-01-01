@@ -28,7 +28,7 @@
 
 ---
 
-**[Download for Chrome, Brave, and Edge](https://github.com/Ruaridh1014/tuck/releases/latest)**
+**[Download the signed CRX](https://github.com/Ruaridh1014/tuck/releases/latest)**
 
 ## Screenshots
 
@@ -68,9 +68,11 @@
   <img src="docs/icon-preview-sheet.png" width="520" alt="Tuck icon preview sheet">
 </p>
 
-## Installation (Developer Mode)
+## Installation
 
-1. Download and extract the extension ZIP from the [latest GitHub Release](https://github.com/Ruaridh1014/tuck/releases/latest), or clone the repository:
+The [latest release](https://github.com/Ruaridh1014/tuck/releases/latest) includes a signed `.crx` for browsers that permit local CRX installation. On desktop Chrome for macOS or Windows, use the unpacked installation below for this GitHub release.
+
+1. Clone the repository:
    ```bash
    git clone https://github.com/Ruaridh1014/tuck.git
    ```
